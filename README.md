@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Chandrabhanu Prusty — The Grand Line
 
-## Getting Started
+Phase 00 project foundation. Local Next.js App Router portfolio; no deployment or final cinematic scene in this phase.
 
-First, run the development server:
+## Setup
+Use npm with the lockfile. Node >=20.9 is required by Next; use a maintained Node LTS. Run `npm ci`, then `npm run dev` and open http://localhost:3000. For production run `npm run build`, then `npm start`.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Checks
+- `npm run lint`: ESLint.
+- `npm run typecheck`: Next route type generation and strict TypeScript.
+- `npm run build`: production build.
+- `npm run test:browser`: Playwright Chromium desktop/mobile smoke and content invariant checks; starts its own production server on port 3100. Build first.
+- `npm run test:browser:ui`: interactive Playwright runner.
+- `npm run check`: lint, typecheck, build.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Install the browser once with `npx playwright install chromium` if absent. No API keys or environment variables are required. No GitHub request runs at build or page load.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Working rules
+Read AGENTS.md, DESIGN.md, ARCHITECTURE.md, CONTENT.md, ASSETS.md and ROADMAP.md. Read installed Next docs before coding. Edit data records rather than duplicating facts in scenes. Keep evidence and date precision explicit. Add project/achievement milestones to extend normalized journey; test joins and publication rules. Preserve user edits and never commit secrets. Strict Phase 00 scope: dependencies are prepared, heavy engines are not loaded in the page.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Skills
+Used: design-taste-frontend (direction), impeccable (context/craft guidance), vercel-react-best-practices (server boundaries), gsap-react and gsap-scrolltrigger (future ownership/cleanup planning), motion (ownership guidance), playwright-cli (browser workflow), sites (local-only routing). No Three.js skill was installed; official R3F documentation supplies compatibility guidance. Web Design Guidelines is installed but no full compliance audit is claimed. Final visual design reviews and cinematic gates belong to later implementation phases.
 
-## Learn More
+## Verified dependency versions (25 November 2026)
+Next 16.4.6; React/ReactDOM 19.3.0; TypeScript 5.9.3; Tailwind 4.3.3; Three 0.187.0; Fiber 9.8.2; Drei 10.7.9; GSAP 3.15.1; @gsap/react 2.1.2; Motion 14.14.0; Lenis 1.3.28; Zustand 5.1.0; Zod 4.6.7; Lucide React 1.80.0; Playwright 1.65.1. npm resolved peers without overrides; npm install reported zero vulnerabilities. Exact dependency tree is pinned in package-lock.json. Runtime tested on Node 26.13.1.
 
-To learn more about Next.js, take a look at the following resources:
+## Phase 00 verification notes
+Production build generates static `/` and default `/_not-found` routes. Lint excludes installed agent tooling; TypeScript excludes those directories too. Chromium checks cover desktop/mobile, keyboard skip link, exact Unicode text, no horizontal overflow, reduced-motion readability, no page errors, JavaScript-disabled content and journey publication/extension invariants. Screenshots are saved in ignored test-results/. No cinematic design gate or WebGL performance audit is claimed in this foundation phase. Next emits a non-blocking warning about an unrelated parent pnpm-workspace.yaml; this npm project does not consume it.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Phase 01
+Open / for ten voyage chapters, /recruiter for the professional summary, and /projects/[slug] for repository notes. Run npm run check then npm run test:browser. See ROADMAP.md for phase status.

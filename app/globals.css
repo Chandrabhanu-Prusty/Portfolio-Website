@@ -1,26 +1,12 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+:root { color-scheme: dark; --navy:#0B1426; --ocean:#176B87; --gold:#D4A853; --parchment:#F0DEC0; --red:#C83D3D; --white:#F5F5F2; }
+@theme inline { --color-background:var(--navy); --color-foreground:var(--white); --font-sans:Arial,Helvetica,sans-serif; }
+* { box-sizing:border-box; } body { margin:0; min-height:100svh; display:flex; flex-direction:column; background:var(--navy); color:var(--white); font-family:Arial,Helvetica,sans-serif; line-height:1.65; }
+::selection { background:var(--gold); color:var(--navy); } a { color:inherit; text-underline-offset:.3em; } a:focus-visible { outline:2px solid var(--gold); outline-offset:6px; }
+.skip { position:absolute; top:-100px; left:24px; padding:12px; background:var(--gold); color:var(--navy); } .skip:focus { top:16px; }
+header,main,footer { width:min(1120px,calc(100% - 64px)); margin-inline:auto; } header { display:flex; justify-content:space-between; gap:24px; padding:28px 0; border-bottom:1px solid #d4a85355; } header a { text-decoration:none; font-weight:600; } header span { color:var(--parchment); font-size:.875rem; }
+main { flex:1; display:flex; flex-direction:column; justify-content:center; padding-block:64px 28px; }
+h1 { font-family:Georgia,'Times New Roman',serif; color:var(--parchment); font-weight:400; font-size:clamp(3.25rem,8vw,6rem); line-height:1.05; letter-spacing:-.03em; margin:auto 0 32px; } h1 span { display:block; font-family:Arial,Helvetica,sans-serif; font-size:clamp(1.15rem,3vw,1.65rem); line-height:1.5; letter-spacing:0; color:var(--gold); margin-top:24px; }
+p { max-width:65ch; margin:0 0 16px; } .intro { font-size:1.2rem; } nav { display:flex; flex-wrap:wrap; gap:24px; margin:24px 0 64px; color:var(--gold); } nav a:hover { color:var(--white); }
+footer { display:flex; justify-content:space-between; gap:24px; padding:24px 0 28px; border-top:1px solid #d4a85355; color:var(--parchment); font-size:.875rem; }
+@media(max-width:600px) { header,main,footer { width:calc(100% - 40px); } header,footer { flex-direction:column; gap:8px; } main { padding-top:48px; } }

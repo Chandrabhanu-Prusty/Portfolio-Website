@@ -1,0 +1,25 @@
+# Content ledger
+
+As of 25 November 2026. Source: owner-provided Phase 00 brief. Owner-provided facts are not independently verified public evidence.
+
+## Confirmed by owner
+Chandrabhanu Prusty; born 18 December 2005 in Bhubaneswar, Odisha, India; current city Kharghar, Navi Mumbai. Birth details are stored but not displayed on the foundation page.
+GitHub: https://github.com/Chandrabhanu-Prusty
+LinkedIn: https://www.linkedin.com/in/chandrabhanu-prusty/
+
+Education: Hindu Public School, Hyderabad, initial three junior years; Green Fingers Global School, Kharghar, Classes 1–10, CBSE Class 10 93.8%; PACE, Kharghar, integrated science Classes 11–12; Radcliffe School, Kharghar, completed Class 12, CBSE 94%; VESIT Computer Engineering joined 19 September 2024. School dates and graduation date unknown.
+
+Experience: August 2025 GDG on Campus Operations; June 2026 ISA-VESIT Junior Software Developer; August 2026 promotion to GDG on Campus Organizer, current role per owner. L&T Technology Services internship December 2025–January 2026 requires resume/profile verification and is not published.
+
+Hackathons: SIH 2025 August internal finalist; HackQuinox 2.0 early February 2026 TrustDocs (Top 20 unverified, withheld); Invictus 14–15 February 2026; Syrus approximately March 2026 (date pending); Odoo online July 2026 and offline finale 5–6 September 2026 Gandhinagar; SIH 2026 September internal round; TCS October 2026. Participation details/results beyond those supplied remain unknown. Exclude Tech Sprint and GDG Mumbai Hackathon from public showcases.
+
+## Proposed projects
+All nine mappings are in data/projects.ts and data/characters.ts: Bachat Karo/Crocodile/Alabasta; Project BEN/Vegapunk/Egghead; SportsPulse/Mihawk/gothic castle; Electrolyte Solutions/Eustass Kid/industrial scrapyard; Seva Sahyog/Shanks/coastal village; TrustDocs/Law/ROOM; PeopleFlow or PeoplePay360/Whitebeard/Moby Dick; Onboarding AI Agent/Kizaru/light environment; Project JARVIS/Roger/Pirate King’s deck. Names, repository URLs, descriptions, technologies, contributions and actual milestones are pending verification. None are publicly showcased yet.
+
+Seven skill categories exist as empty evidence containers. No proficiency percentages or unsupported technology claims.
+
+## Verification workflow
+Use GitHub's documented public REST endpoint GET /users/Chandrabhanu-Prusty/repos with pagination (https://docs.github.com/en/rest/repos/repos#list-repositories-for-a-user). Store only relevant public metadata, retrieval time and source URLs. Creation/push/release dates are not completion dates. Confirm contributions and milestones with the owner. Initial sandbox lookup failed; an approved public REST lookup succeeded. data/github-metadata.json records retrieval time, source and all 35 returned repositories (one page, fewer than 100). All nine proposed projects have matching repositories; see data/projects.ts for verified URLs, API descriptions and distinct creation/push timestamps. SportsPulse maps to DE-mini-project; Electrolyte Solutions maps to Invictus-Hackathon; JARVIS maps to JARVIS-Final. Primary language alone is not a verified full technology stack. Contribution and milestone evidence remains pending, so projects stay unpublished. Build/runtime never fetch GitHub. Resume and portrait are not yet supplied.
+
+## Phase 01 display policy
+Project notes expose matched public repository descriptions, primary languages and links. Creative mappings describe proposed art direction. These views make no individual contribution, completion-date or proficiency claims. The route still excludes unverified personal milestones.

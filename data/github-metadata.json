@@ -1,0 +1,321 @@
+{
+  "source": "https://api.github.com/users/Chandrabhanu-Prusty/repos?per_page=100",
+  "retrievedAt": "2026-11-25T14:37:54.5209092Z",
+  "repositories": [
+    {
+      "name": "AppFlowy",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/AppFlowy",
+      "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
+      "language": null,
+      "created_at": "2026-06-14T16:13:56Z",
+      "pushed_at": "2026-06-20T07:33:22Z",
+      "fork": true
+    },
+    {
+      "name": "babua-dsa-patterns-course",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/babua-dsa-patterns-course",
+      "description": "my-dsa-journey",
+      "language": "JavaScript",
+      "created_at": "2026-05-05T05:48:22Z",
+      "pushed_at": "2026-07-01T09:10:35Z",
+      "fork": true
+    },
+    {
+      "name": "Bachat-Karo",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/Bachat-Karo",
+      "description": "Bachat Karo (Hindi: \"Save Money\") is not just an expense tracker—it's an AI-first financial companion. It allows users to manage expenses manually or import them from messy real-world sources like bank SMS, WhatsApp notes, or Excel sheets using advanced LLM-based extraction.",
+      "language": "Dart",
+      "created_at": "2026-03-23T16:53:06Z",
+      "pushed_at": "2026-08-15T11:18:11Z",
+      "fork": false
+    },
+    {
+      "name": "Chandrabhanu-Prusty",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/Chandrabhanu-Prusty",
+      "description": null,
+      "language": null,
+      "created_at": "2026-11-24T17:57:41Z",
+      "pushed_at": "2026-11-25T07:54:19Z",
+      "fork": false
+    },
+    {
+      "name": "DE-mini-project",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/DE-mini-project",
+      "description": "SportsPulse is an automated data engineering platform that transforms raw Indian Premier League (IPL) JSON match files into actionable cricket analytics. It cleanses and normalizes delivery-level data, computes key performance metrics loads them into a PostgreSQL warehouse and visualizes insights through an interactive Streamlit and Plotly dashbord",
+      "language": "Python",
+      "created_at": "2026-10-15T17:49:14Z",
+      "pushed_at": "2026-10-29T05:20:09Z",
+      "fork": false
+    },
+    {
+      "name": "devops-python-ci-pipeline",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/devops-python-ci-pipeline",
+      "description": "Experiment 8 - DevOps CI Pipeline using GitHub Actions and Python",
+      "language": "Python",
+      "created_at": "2026-09-18T06:09:40Z",
+      "pushed_at": "2026-09-18T06:19:36Z",
+      "fork": false
+    },
+    {
+      "name": "DSA-sem3",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/DSA-sem3",
+      "description": "DSA codes of sem 3",
+      "language": "Java",
+      "created_at": "2025-08-10T08:20:10Z",
+      "pushed_at": "2025-11-03T16:52:03Z",
+      "fork": false
+    },
+    {
+      "name": "first-contributions",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/first-contributions",
+      "description": "🚀✨ Help beginners to contribute to open source projects",
+      "language": null,
+      "created_at": "2026-06-09T17:29:11Z",
+      "pushed_at": "2026-06-09T17:51:27Z",
+      "fork": true
+    },
+    {
+      "name": "FSWD-lost-and-found",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/FSWD-lost-and-found",
+      "description": "A full-stack Lost & Found portal for the VESIT community, featuring secure authentication, smart item discovery, advanced search filters, and real-time tracking of lost and found belongings.",
+      "language": "JavaScript",
+      "created_at": "2026-03-24T17:02:13Z",
+      "pushed_at": "2026-03-24T17:02:21Z",
+      "fork": false
+    },
+    {
+      "name": "git-practice",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/git-practice",
+      "description": null,
+      "language": null,
+      "created_at": "2024-10-11T14:07:51Z",
+      "pushed_at": "2024-10-11T14:12:41Z",
+      "fork": false
+    },
+    {
+      "name": "GIT-SET-GO-forking",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/GIT-SET-GO-forking",
+      "description": null,
+      "language": null,
+      "created_at": "2025-10-25T12:17:55Z",
+      "pushed_at": "2025-10-25T12:14:41Z",
+      "fork": true
+    },
+    {
+      "name": "HackHub",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/HackHub",
+      "description": "HackHub is a repo for new developers to upload their projects by submitting pull requests. Whether it's a small script or a full app, all contributions are welcome. Start contributing and showcase your work!",
+      "language": "HTML",
+      "created_at": "2024-10-10T10:54:07Z",
+      "pushed_at": "2024-10-11T15:00:53Z",
+      "fork": true
+    },
+    {
+      "name": "InterviewGuard-AI",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/InterviewGuard-AI",
+      "description": "AI-powered interview screening platform that analyzes interview responses, identifies skill inconsistencies, and generates explainable risk assessments with video interview analysis and human-review recommendations.",
+      "language": null,
+      "created_at": "2026-10-15T10:48:45Z",
+      "pushed_at": "2026-10-15T10:45:41Z",
+      "fork": true
+    },
+    {
+      "name": "Invictus-Hackathon",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/Invictus-Hackathon",
+      "description": "Electrolyte Solutions — PCB Inventory Automation System is an end-to-end PERN stack application designed to streamline manufacturing workflows for electronics hardware teams. It solves inventory bottlenecks through bulk Excel imports for components and multi-level BOMs, ensures zero stock-drift via atomic PostgreSQL row-locking transactions during",
+      "language": "JavaScript",
+      "created_at": "2026-11-21T14:33:22Z",
+      "pushed_at": "2026-11-21T14:36:52Z",
+      "fork": false
+    },
+    {
+      "name": "jarvis-backend",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/jarvis-backend",
+      "description": null,
+      "language": "Python",
+      "created_at": "2026-08-31T16:41:58Z",
+      "pushed_at": "2026-08-31T16:48:10Z",
+      "fork": false
+    },
+    {
+      "name": "JARVIS-Final",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/JARVIS-Final",
+      "description": "JARVIS is a lightweight, responsive, and secure AI desktop and voice assistant engineered specifically for Windows. It pairs a cyberpunk-themed HUD frontend with a high-performance local Python backend to provide low-latency voice and text interaction, smart web navigation, and native desktop automation.",
+      "language": "TypeScript",
+      "created_at": "2026-08-27T04:47:52Z",
+      "pushed_at": "2026-08-30T18:04:19Z",
+      "fork": false
+    },
+    {
+      "name": "jarvis-frontend",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/jarvis-frontend",
+      "description": null,
+      "language": "TypeScript",
+      "created_at": "2026-08-31T13:26:24Z",
+      "pushed_at": "2026-08-31T15:49:28Z",
+      "fork": false
+    },
+    {
+      "name": "LeetCode",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/LeetCode",
+      "description": "Leetcode solutions",
+      "language": "Java",
+      "created_at": "2026-07-13T07:34:17Z",
+      "pushed_at": "2026-08-16T08:09:56Z",
+      "fork": false
+    },
+    {
+      "name": "Local_Repo",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/Local_Repo",
+      "description": "First local repo",
+      "language": "HTML",
+      "created_at": "2025-08-08T17:35:49Z",
+      "pushed_at": "2025-08-09T06:20:25Z",
+      "fork": false
+    },
+    {
+      "name": "MERN-Thinkboard",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/MERN-Thinkboard",
+      "description": null,
+      "language": "JavaScript",
+      "created_at": "2026-02-08T17:20:15Z",
+      "pushed_at": "2026-02-08T17:49:50Z",
+      "fork": false
+    },
+    {
+      "name": "Microproject_Sem_5",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/Microproject_Sem_5",
+      "description": "Campus events face overbooking, unfair waitlists, and slow check-in bottlenecks. Marque solves this with an AWS Serverless (Lambda, DynamoDB, API Gateway, S3) and React+Vite platform delivering ACID zero-overbooking seat reservations, deterministic FIFO waitlist promotion, single-use cryptographic QR ticketing, and live camera check-in.",
+      "language": "TypeScript",
+      "created_at": "2026-10-25T07:32:13Z",
+      "pushed_at": "2026-11-14T17:46:56Z",
+      "fork": false
+    },
+    {
+      "name": "ML-Virtual-Lab",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/ML-Virtual-Lab",
+      "description": "The project demonstrates PCA, SVD, t-SNE, and UMAP for reducing and visualizing high-dimensional data. PCA and SVD are linear methods, while t-SNE and UMAP use nonlinear techniques to reveal complex data patterns.",
+      "language": "JavaScript",
+      "created_at": "2026-11-05T17:50:43Z",
+      "pushed_at": "2026-11-05T17:51:46Z",
+      "fork": false
+    },
+    {
+      "name": "ML_Project",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/ML_Project",
+      "description": "End-to-end comparative analysis of 7 ML classifiers for credit card fraud detection on highly imbalanced data. Features stratified CV, SMOTE & class-weight tuning, FastAPI scoring API, and an interactive Streamlit dashboard",
+      "language": "Python",
+      "created_at": "2026-11-17T14:27:27Z",
+      "pushed_at": "2026-11-21T16:51:01Z",
+      "fork": false
+    },
+    {
+      "name": "My_Repo_Demo",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/My_Repo_Demo",
+      "description": "This is kind of my first repository",
+      "language": "HTML",
+      "created_at": "2025-08-08T16:24:31Z",
+      "pushed_at": "2025-08-08T17:23:59Z",
+      "fork": false
+    },
+    {
+      "name": "Onboarding-AI-Agent",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/Onboarding-AI-Agent",
+      "description": "Syrus Onboarding Agent is an AI-powered developer onboarding platform built for the Syrus 2026 Hackathon. It helps new engineers quickly understand company processes, technical standards, project architecture, and development workflows through a personalized conversational assistant.",
+      "language": "JavaScript",
+      "created_at": "2026-03-17T14:35:39Z",
+      "pushed_at": "2026-11-21T16:16:59Z",
+      "fork": false
+    },
+    {
+      "name": "PeoplePay360-HR-Payroll",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/PeoplePay360-HR-Payroll",
+      "description": "PeoplePay360 is an integrated HR & Payroll platform that connects employee records, contracts, attendance, leave, salary structures, payroll processing, payslips, and reporting. It focuses on accurate payroll logic, validations, role-based access, warnings, and live HR insights through a unified workflow.",
+      "language": "TypeScript",
+      "created_at": "2026-09-05T04:49:33Z",
+      "pushed_at": "2026-09-06T04:45:50Z",
+      "fork": false
+    },
+    {
+      "name": "Project-Ben",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/Project-Ben",
+      "description": "An intelligent, voice-first AI notification & email assistant for Android inspired by the Omnitrix. Features a hands-free floating voice overlay, Groq LLM integration, and 36-hour local privacy retention.",
+      "language": "Dart",
+      "created_at": "2026-10-27T07:45:04Z",
+      "pushed_at": "2026-10-31T18:44:59Z",
+      "fork": false
+    },
+    {
+      "name": "SEA-Self-learning",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/SEA-Self-learning",
+      "description": null,
+      "language": null,
+      "created_at": "2026-08-31T07:38:48Z",
+      "pushed_at": "2026-08-31T07:40:02Z",
+      "fork": false
+    },
+    {
+      "name": "Sem-4-Practicals",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/Sem-4-Practicals",
+      "description": null,
+      "language": "Java",
+      "created_at": "2026-04-26T16:10:23Z",
+      "pushed_at": "2026-08-01T15:55:31Z",
+      "fork": false
+    },
+    {
+      "name": "Seva-Sahyog-Education-Platform",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/Seva-Sahyog-Education-Platform",
+      "description": "Seva Sahyog Education Platform is a Flutter and Supabase-based education management system built to support NGOs and community learning centres. It helps administrators and teachers manage student enrollment, attendance, examination results, learning centres, zones, and teacher workflows from a centralized platform.",
+      "language": "Dart",
+      "created_at": "2026-11-23T15:46:53Z",
+      "pushed_at": "2026-11-23T15:49:00Z",
+      "fork": false
+    },
+    {
+      "name": "SIH-Algoholics",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/SIH-Algoholics",
+      "description": "An enterprise AI/ML risk intelligence and case management platform for MPLADS public infrastructure spending, featuring 12 anomaly detectors, GIS mapping, explainable risk scoring, and evidence-grounded AI copilot.",
+      "language": "JavaScript",
+      "created_at": "2026-08-24T14:49:23Z",
+      "pushed_at": "2026-08-29T08:40:51Z",
+      "fork": false
+    },
+    {
+      "name": "TCS-Self-Learning",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/TCS-Self-Learning",
+      "description": "This repository contains the complete practical portfolio for the 30-Hour JFLAP Self-Learning Assignment in Theory of Computer Science.",
+      "language": null,
+      "created_at": "2026-11-19T09:46:44Z",
+      "pushed_at": "2026-11-19T09:48:21Z",
+      "fork": false
+    },
+    {
+      "name": "todo-list-app",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/todo-list-app",
+      "description": null,
+      "language": "JavaScript",
+      "created_at": "2026-02-15T15:45:32Z",
+      "pushed_at": "2026-02-15T15:45:44Z",
+      "fork": false
+    },
+    {
+      "name": "TransitOps",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/TransitOps",
+      "description": "Objective: Build an end-to-end transport operations platform that digitizes vehicle, driver, dispatch, maintenance, and expense management while enforcing business rules and providing operational insights.",
+      "language": "TypeScript",
+      "created_at": "2026-07-12T03:27:50Z",
+      "pushed_at": "2026-07-12T12:38:15Z",
+      "fork": false
+    },
+    {
+      "name": "TrustDocs",
+      "html_url": "https://github.com/Chandrabhanu-Prusty/TrustDocs",
+      "description": "TrustDocs — Explainable, AI-powered document understanding platform for legal, financial, and medical documents. Features evidence-backed RAG, native-script Indian language support, cognitive accessibility, and verifiable source citations.",
+      "language": "JavaScript",
+      "created_at": "2026-02-15T14:47:24Z",
+      "pushed_at": "2026-02-15T15:05:08Z",
+      "fork": false
+    }
+  ]
+}
