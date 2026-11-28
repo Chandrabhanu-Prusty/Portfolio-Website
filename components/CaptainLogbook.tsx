@@ -29,7 +29,7 @@ export function CaptainLogbook({entries,children}:{entries:readonly string[];chi
   },{scope:root,dependencies:[current,enhanced],revertOnUpdate:true});
 
   useEffect(()=>{
-    const stage=root.current?.closest<HTMLElement>(".cabin-stage");
+    const stage=root.current?.closest<HTMLElement>(".captain");
     if (!stage) return;
     const motion=matchMedia("(prefers-reduced-motion: reduce)");
     function reset() {

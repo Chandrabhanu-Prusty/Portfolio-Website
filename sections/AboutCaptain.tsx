@@ -18,9 +18,9 @@ const alliances=allianceIds.flatMap(id=>experience.filter(role=>role.id===id && 
 export function AboutCaptain() {
   const href = availableResume;
   return <section id="about" className="chapter captain" aria-labelledby="about-title">
+    <Image {...artwork["captain-cabin"]} alt="" sizes="100vw" className="cabin-backdrop" />
+    <span className="cabin-sun" aria-hidden="true" />
     <div className="cabin-stage">
-      <Image {...artwork["captain-cabin"]} alt="" sizes="100vw" className="cabin-backdrop" />
-      <span className="cabin-sun" aria-hidden="true" />
       <div className="captain-heading">
         <small>CHAPTER 02 / ABOUT</small>
         <h2 id="about-title">The Captain</h2>

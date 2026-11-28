@@ -52,10 +52,26 @@ test("the cabin integrates its artwork, portrait and book controls",async({page}
   await poster.evaluate(element=>element.blur());
   const snapshotStyle=".mast,.pose,.skip{visibility:hidden}";
   if(info.project.name==="desktop"){
-    for(const [width,height] of [[1920,1080],[1440,900],[1280,800],[768,1024],[390,844]]) {
+    for(const [width,height] of [[2560,1440],[1920,1080],[1792,1008],[1600,900],[1440,900],[1366,768],[1280,800],[1024,768],[768,1024],[390,844]]) {
       await page.setViewportSize({width,height});
       expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
-      await cabin.screenshot({path:info.outputPath(`cabin-${width}.png`),style:snapshotStyle});
+      const backdrop = await cabin.locator(".cabin-backdrop").boundingBox();
+      expect(backdrop!.x).toBeLessThanOrEqual(0);
+      expect(backdrop!.width).toBeGreaterThanOrEqual(width);
+      if (width > 576) {
+        const spreadBox = await log.locator(".logbook-spread").boundingBox();
+        const pages = await log.locator('.logbook-entry[data-current="true"] > div').evaluateAll(els =>
+          els.map(el => el.getBoundingClientRect().toJSON()));
+        for (const p of pages) {
+          expect(p.left).toBeGreaterThanOrEqual(spreadBox!.x);
+          expect(p.right).toBeLessThanOrEqual(spreadBox!.x + spreadBox!.width);
+          expect(p.top).toBeGreaterThanOrEqual(spreadBox!.y);
+          expect(p.bottom).toBeLessThanOrEqual(spreadBox!.y + spreadBox!.height);
+        }
+      }
+      if ([2560,1920,1440,1024,768,390].includes(width)) {
+        await cabin.screenshot({path:info.outputPath(`cabin-${width}.png`),style:snapshotStyle});
+      }
     }
   } else await cabin.screenshot({path:info.outputPath("cabin-touch.png"),style:snapshotStyle});
   await page.emulateMedia({reducedMotion:"no-preference"});
