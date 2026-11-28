@@ -20,13 +20,13 @@ test("content joins and journey publication rules",()=>{
 });
 test("foundation is readable, responsive and error-free",async({page},testInfo)=>{
  const errors:string[]=[]; page.on("pageerror",e=>errors.push(e.message)); page.on("console",m=>{ if(m.type()==="error") errors.push(m.text()); });
- await page.goto("/"); await expect(page).toHaveTitle("Chandrabhanu Prusty — The Grand Line");
+ await page.addInitScript(() => sessionStorage.setItem("grand-line.transmission.v1","1")); await page.goto("/"); await expect(page).toHaveTitle("Chandrabhanu Prusty — The Grand Line");
  await expect(page.getByRole("heading",{level:1})).toContainText("The Grand Line");
  await expect(page.getByRole("link",{name:"Explore GitHub"})).toHaveAttribute("href","https://github.com/Chandrabhanu-Prusty");
  await page.keyboard.press("Tab"); await expect(page.getByRole("link",{name:"Skip to content"})).toBeFocused();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  await page.locator("main").click();
- await expect(page.locator(".intro")).toContainText("I\u2019m Chandrabhanu Prusty");
+ await expect(page.locator("#home .dawn-footer")).toContainText("Chandrabhanu Prusty");
  await page.emulateMedia({reducedMotion:"reduce"}); await expect(page.locator("main")).toBeVisible(); expect(errors).toEqual([]);
  await page.screenshot({path:testInfo.outputPath("foundation.png"),fullPage:true});
 });

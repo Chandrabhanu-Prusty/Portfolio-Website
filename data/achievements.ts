@@ -17,16 +17,16 @@ export const achievements = achievementSchema.array().parse([
     "id": "hackquinox",
     "title": "HackQuinox 2.0",
     "evidence": {
-      "status": "needs-verification",
-      "source": "Owner brief",
-      "note": "Early February; Top 20 claim unverified and omitted"
+      "status": "owner-provided",
+      "source": "Phase 02 owner confirmation"
     },
     "projectId": "trustdocs",
     "milestone": {
       "precision": "month",
       "value": "2026-02"
     },
-    "public": false
+    "public": true,
+    "result": "Participation"
   },
   {
     "id": "invictus",
@@ -46,13 +46,17 @@ export const achievements = achievementSchema.array().parse([
   },
   {
     "id": "syrus",
-    "title": "Syrus",
+    "title": "Syrus Hackathon (approximately March 2026)",
     "evidence": {
-      "status": "needs-verification",
-      "source": "Owner brief",
-      "note": "Approximately March 2026; month not confirmed"
+      "status": "owner-provided",
+      "source": "Phase 02 owner confirmation"
     },
-    "public": false
+    "public": true,
+    "result": "Participation",
+    "milestone": {
+      "precision": "month",
+      "value": "2026-03"
+    }
   },
   {
     "id": "odoo-online",
@@ -80,7 +84,8 @@ export const achievements = achievementSchema.array().parse([
     "end": {
       "precision": "day",
       "value": "2026-09-06"
-    }
+    },
+    "result": "Finalist qualification"
   },
   {
     "id": "sih-2026",

@@ -1,0 +1,32 @@
+{
+  "captain-cabin": {
+    "src": "/environments/the-captain/captain-cabin.webp",
+    "width": 2400,
+    "height": 1018
+  },
+  "captain-dossier": {
+    "src": "/environments/the-captain/captain-dossier.webp",
+    "width": 1300,
+    "height": 780
+  },
+  "captain-logbook": {
+    "src": "/environments/the-captain/captain-logbook.webp",
+    "width": 1300,
+    "height": 644
+  },
+  "parchment-texture": {
+    "src": "/environments/the-captain/parchment-texture.webp",
+    "width": 1200,
+    "height": 1200
+  },
+  "captain-real": {
+    "src": "/portraits/captain-real.webp",
+    "width": 1381,
+    "height": 1850
+  },
+  "captain-wanted": {
+    "src": "/portraits/captain-wanted.webp",
+    "width": 1223,
+    "height": 1850
+  }
+}

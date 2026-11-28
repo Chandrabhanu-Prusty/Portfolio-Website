@@ -28,3 +28,44 @@ No generic card grids, excessive rounded cards, unnecessary gradients, glassmorp
 
 ## Phase 01 visual system
 The voyage uses an original engraved sunrise plate, parchment portrait mount, chronological ledger, specimen labels, character studies and a night closing spread. Typography uses installed system serif, sans and monospace families. app/voyage.css contains the palette, spacing, layout and interaction tokens.
+
+## Phase 02 video composition
+
+The approved cabin video fills the viewport at its original aspect ratio, with a right-biased crop on phones. A small italic signature sits at the top left. Parchment lettering types directly over the lower-left negative space from 6.10 to 7.07 seconds, synchronized to the embedded greeting. The embedded track starts muted. A compact sound control offers immediate opt-in, and Replay Intro can reuse that preference on a click. Dark fabric sweeps across the screen after the clip and reveals Romance Dawn. The procedural receiver appears only when the video is unavailable.
+
+## Romance Dawn, Phase 03B
+
+The mast bisects the stage and Luffy stands forward on its axis. The broad rear figures flank Brook, leaving clear headroom above the middle ranks. Chopper occupies the gap at Luffy's right foot. The chapter title and dream line sit in the sky. The lower edge carries the owner's name, professional identity, voyage link and social profiles. The arrow on the voyage link points toward the next chapter. Portrait view regroups the formation in three ranks and shortens the painted environment to keep feet clear of the signature. Both views use the owner's sunrise palette and the same crew art. Owner composition approval is pending.
+
+## Observation Haki and awakenings
+
+A small feathered lens follows a visible character silhouette. Holding for 600 ms commits the reveal, with energy gathering in the last 220 ms. The cursor settles over 110 ms. Most awakenings last 850 ms and release over 480 ms. Zoro cuts through in 760 ms. Chopper expands over 950 ms and settles back over 580 ms. Touch and keyboard activation bypass the hold. Reduced motion presents the selected form immediately with its name, role and ability.
+
+| Character | Awakening direction |
+|---|---|
+| Luffy | Expanding cloud curls, a spring-like settling motion and a fine red-black bolt |
+| Zoro | Oblique blade sweep, a hooked emerald flame and dark broken lightning |
+| Nami | Storm above the staff, forked gold and blue electrical arcs |
+| Usopp | Mask at the brow, radial marks and trailing cape lines |
+| Sanji | A vertical reveal from the leg with blue flame tongues and embers |
+| Chopper | Grounded expansion with two low banks of dust and impact marks |
+| Robin | Outward-opening wings traced by purple shadow and mist |
+| Franky | Four staggered mechanical bands, scanning lines and short metallic sparks |
+| Brook | Green wisps crossing the blade and fine cyan frost cuts |
+| Jinbe | A turning current at the hands, droplets and a receding ripple |
+
+Idle artwork remains still. An ability caption replaces the discovery hint during awakening. In portrait framing it follows the tagline in normal text flow. Large forms retain the original figure's hit region so nearby crew remain reachable.
+
+## Living Thousand Sunny
+
+Water displacement follows the painted sea below the horizon. Warm sunlight rises at the left and the flag loosens toward its free edge. The crew shares the ship's roll. Luffy and Brook use a small vertical idle expansion about their feet. The existing type hierarchy retains the Georgia display and shifts toward a warmer parchment treatment. A scene motion control sits below the professional identity.
+
+Awakening reflections stay around the actor's deck contact. Luffy and Jinbe use pale and blue ripple bands, Zoro uses a slanted emerald reflection, Nami a golden storm pool, and Usopp a warm streak. Sanji's blue light stays close to his leg. Chopper's dust bank fades to a low residue. Robin casts an extended purple shadow, Franky reflects a narrow metallic highlight, and Brook adds cool haze. The existing character artwork and ability effects remain the visual focus.
+
+## Phase 04A · The Captain
+
+The deck's warm exit opens onto a mounted Wanted poster beside a parchment Captain’s Log. Ink, a quiet paper grain and ruled dividers carry the nautical editorial style. The poster comes first when the columns stack. Its hover tilt and the log's scroll entrance respect reduced motion. The enlargement puts the portrait on a dark backing with a clear close control.
+
+## Phase 04B–04E · Captain’s Cabin
+
+The owner’s cabin painting frames the Wanted poster against the open left wall. The book spread sits on the porthole side above the dossier. The lower gradient brings the location and professional links into one readable line. On a phone, the wall and poster lead into an illustrated book and a larger textured journal page. The golden light follows the porthole and shifts slightly as the chapter scrolls into view. A few dust points follow the pointer within that light. The poster bends slightly under a fine pointer and opens to its full design with an explicit photo toggle.

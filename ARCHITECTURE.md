@@ -31,3 +31,59 @@ React/ReactDOM are paired; Fiber 9 is the documented React 19 pairing (https://r
 
 ## Phase 01 implementation
 Server-rendered sections/Voyage.tsx composes the chapter sequence. data/catalog.ts joins public snapshot facts with creative mappings for the chapter and recruiter views. Navigation, Featured and Archive own local browser state. Motion handles project-control press feedback. Static scene regions expose data-scene attributes for future enhancements.
+
+## Transmission lifecycle
+A homepage-only prepaint check admits fresh sessions with normal motion and no fragment or history traversal. A native full-screen dialog provides focus containment and Escape. GSAP is imported for active playback and owns one scoped timeline. Visibility changes pause media and progress. Cleanup releases media, restores scrolling and returns focus. Public text and navigation are server rendered. A bounded CSS curtain fails open when hydration stalls.
+
+## Romance Dawn scene
+
+RomanceDawn is server-rendered. It reads data/crew.ts for identity, role, ability, effect color and type, depth, hit ellipse, transformation scale and landscape/portrait placements. Each placement is a horizontal anchor, ground height and figure height in percentages of the crew stage. data/crew-art.json stores each form's URL, intrinsic dimensions and measured foot position. Reusable CrewLayer figures translate their own foot point onto the stage anchor and draw at intrinsic aspect ratio. The drop shadow shares that ground point. Outer layers ignore pointer events. Only the inset silhouette targets can receive hits. There are no inert controls in the tab order.
+
+SceneEntrance is the client enhancement boundary. It observes layer load failure and selects the complete painting, and listens for the intro's voyage:arrived event. GSAP animates only the chapter heading, reverts on disposal and skips reduced motion. UI links keep native navigation. The crew list and headings are readable with scripting disabled. The stage reserves a single effects surface. Phase 03C can use the declared normal, proximity, reveal, powered and returning states, mapping pointer, keyboard and touch to one controller and using each powered form's own foot transform. Powered artwork is absent from the initial asset requests.
+
+## Phase 03C character interactions
+
+RomanceDawn supplies the server-rendered artwork and buttons. CrewController enables the buttons after hydration, manages one selected crew member and shares a per-URL decode promise cache. Normal-form alpha silhouettes determine hit order through native SVG fill hit testing and the existing CSS depth order. Keyboard buttons use the same controller. Normal reads and navigation remain available without hydration.
+
+AwakeningLayers gives both images a common SVG coordinate system, 100 units per normal-form height. A single irregular, feathered disc cuts a hole in the normal form and admits the powered form at the same location. Pointer coordinates pass through the inverse screen transform. The powered image is registered at its own aspect ratio and foot position. General Franky's four horizontal mask bands can advance independently. SVG masks are bounded to the union of the two forms.
+
+CrewReveal owns cancellable GSAP hold, tracking, awakening and release tweens. The input controller invalidates pending image decodes on leave. A late download cannot resurrect an abandoned interaction. Each actor can finish its release while the new actor starts. A static powered pose uses no continuous effect animation. Visibility loss, intro focus, navigation and unmount release the artwork and listeners. Reduced motion completes state changes immediately.
+
+data/awakening.ts contains timings, sweep axes, origin, easing and authored ink paths for each ability. One layer of ink passes behind the silhouette and another passes in front. SVG paths exist during an interaction and are removed after release. Motion retains ownership of existing interface feedback. No renderer or animation library shares a character transform.
+
+### Phase 03C file inventory
+
+| Change | Files |
+|---|---|
+| New interaction code | components/CrewController.tsx, components/AwakeningLayers.tsx, animations/CrewReveal.ts |
+| New authored effects and silhouette data | data/awakening.ts, data/crew-silhouettes.json |
+| Scene integration, styling and anchor calibration | components/RomanceDawn.tsx, app/romance-dawn.css, data/crew.ts |
+| New browser coverage | tests/awakening.spec.ts |
+| Updated project guides | ARCHITECTURE.md, ASSETS.md, DESIGN.md, ROADMAP.md |
+
+## Phase 03D and 03E scene motion
+
+SceneEntrance drives the ship, ocean, and sky haze with a single GSAP ticker. The ship wrapper owns the deck, flag, crew, shadows, and reflection coordinates. Desktop pointer displacement is limited to ±5 px horizontally and ±3 px vertically, with 150 ms exponential smoothing. Ship rotation peaks at 0.22° on desktop and 0.075° on touch, with a 1.25 px vertical swell. Overscan covers the moving edges. Text and navigation remain in viewport coordinates. Haki retains the pointer in screen space and uses the current inverse SVG matrix after every camera update, including when the pointer is still.
+
+dawnPaint uses two bounded Canvas 2D surfaces, sharing the same ticker. The ocean renderer offsets only rows below the painted horizon. An optional desktop sky pass drifts source pixels within their existing plane. Flag strips move about the left edge. ResizeObserver supplies dimensions. Backing widths cap at 1152 px on desktop and 720 px on touch, devices reporting limited resources, or under sustained frame pressure, with target drawing intervals of 33 and 55 ms. Offscreen visibility, replay, reduced motion, and the pause control suspend painting. CSS layers support static and missing-context rendering. Missing ocean or deck art selects the complete painting.
+
+The intro arrival event starts a short GSAP heading and footer settlement. Existing native links retain immediate access to chapters. The deck dissolves visually into The Captain through a short tonal gradient.
+
+### Phase 03D and 03E file inventory
+
+- New painting code in animations/dawnPaint.ts and verification in tests/living-deck.spec.ts.
+- Scene lifecycle, painting and shared geometry in components/SceneEntrance.tsx, components/RomanceDawn.tsx and app/romance-dawn.css.
+- Screen-space Haki tracking in animations/CrewReveal.ts and components/CrewController.tsx.
+- Scene art, behavior and phase records in ASSETS.md, DESIGN.md, ARCHITECTURE.md and ROADMAP.md.
+
+Local Chromium development measurements over three seconds were approximately 10 frame callbacks and 5 ocean paints per second at 1440 × 900, and 48 callbacks and 15 paints per second at 390 × 844 using touch emulation. Both runs selected lighter painting. These measurements describe the local test host. Desktop smoothness and physical-device performance remain open.
+
+## Phase 04A · About
+
+AboutCaptain is a server-rendered section at the existing #about anchor. Its CaptainLog reads the shared profile and public experience records. CaptainPoster owns the native dialog and focus restoration. Its anchor points to the original artwork as a fallback. Next Image supplies appropriately sized renditions. A chapter stylesheet owns the parchment, layout and optional motion. Phase 04B can replace the visual surfaces and add a dossier while retaining the content and chapter anchor.
+
+## Phase 04B–04E · Cabin interaction
+
+AboutCaptain renders the cabin and entry content on the server. CaptainLogbook adds directional GSAP paper turns, a native entry selector and previous and next controls. Reduced motion displays the selected entry directly. Without JavaScript the four entries remain in document order. CaptainPoster keeps its native modal and original PNG anchor fallback. The native dossier disclosure provides the same ResumeActions as Recruiter Mode. The local PDF is checked once at module initialization so the routes remain prerenderable. Missing or malformed local PDF markers select a forthcoming state.
+
+Cabin light uses a CSS view timeline and pointer offsets limited to the dust layer. The journal cleans up its GSAP context and cabin event listeners. The scroll-linked atmosphere has no continuous render loop. Canvas and WebGL remain outside this chapter.

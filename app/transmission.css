@@ -1,0 +1,31 @@
+html[data-transmission]::before {content:"";position:fixed;inset:0;z-index:99;background:#0a1118;pointer-events:none;animation:fail-open .1s 3s forwards}
+@keyframes fail-open {to{visibility:hidden}}
+.signal .replay{margin-left:auto;text-decoration:underline;text-underline-offset:.2em;color:var(--paper)}
+.transmission{position:fixed;inset:0;box-sizing:border-box;width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:0;border:0;overflow:hidden;background:#0b131c;color:#f0dec0;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);text-align:left}
+.transmission::backdrop{background:transparent}.cabin,.layer,.cabin video,.lamplight,.flag{position:absolute;inset:0;width:100%;height:100%}
+.cabin{background:#1e2428 url('/cinematics/moshi-moshi/cabin-receiver.svg') 50% 52%/cover no-repeat}
+.layer,.cabin video{object-fit:cover}.layer-2{visibility:hidden}.transmission[data-stage] .layer-1{visibility:hidden}.transmission[data-stage] .layer-2{visibility:visible}
+.lamplight{background:radial-gradient(ellipse at 35% 50%,#e89c442d,transparent 42%);pointer-events:none}
+.film-top,.film-controls,.message{position:absolute;left:clamp(1.4rem,5vw,6rem);right:clamp(1.4rem,5vw,6rem)}
+.film-top,.film-controls{display:flex;align-items:center;justify-content:space-between}.film-top{top:5%;font: .78rem var(--mono);letter-spacing:.16em;text-shadow:0 1px 4px #000}
+.message{bottom:15%;width:fit-content;padding:.8rem 1rem;border-left:2px solid #e3ad66;background:#111c24ee}.message p,.message small{font:.75rem var(--mono);letter-spacing:.14em}.message h2{font:clamp(2rem,5vw,5rem)/1.2 var(--mono);min-width:12ch;color:#ffe9ba}.message small{visibility:hidden}.transmission[data-stage=established] .message small{visibility:visible}.message i{display:inline-block;width:.35em;height:.8em;background:currentColor;animation:cursor .7s steps(1) infinite}@keyframes cursor{50%{opacity:0}}
+.flag{left:-115%;width:115%;clip-path:polygon(0 0,95% 0,100% 26%,94% 52%,100% 78%,95% 100%,0 100%);background:repeating-linear-gradient(107deg,#0a141e 0%,#20303b 11%,#101a24 19%);pointer-events:none}
+.film-controls{bottom:4%;justify-content:flex-end;gap:.6rem}.film-controls button{font: .9rem var(--sans);padding:.75rem 1.1rem;border:1px solid #ae9f85;background:#101923;color:#f0dec0}
+@media(max-width:48rem){.cabin{background-position:63% center}.pose{position:relative;inset:auto;margin:0;width:max-content;border:0}.pose summary,.pose nav{background:var(--navy);border:1px solid var(--gold)}.pose nav{bottom:auto;top:2.4rem}.signal{min-height:3.2rem;padding-right:10rem}.signal .replay{margin-left:0}.film-top{font-size:.66rem}.message{bottom:16%}}
+@media(prefers-reduced-motion:reduce){.message i{animation:none}html[data-transmission]::before{display:none}}
+
+@media(max-width:48rem){.mast{gap:.4rem}.mast .pose summary{font-size:0;gap:.25rem;padding:.45rem}.mast .pose summary::after{font-size:.72rem}.mast .recruit{margin-left:auto}.signal{padding-right:var(--gap)}.signal .replay{margin-left:auto}}
+
+.transmission[data-visual="video"] .cabin{background:#101722}
+.cabin video{object-position:64% center}
+.transmission[data-visual="video"] .lamplight{display:none}
+.message{z-index:1;padding:0;border:0;background:none;text-shadow:0 2px 4px #070a0c,0 0 22px #060a0e;bottom:17%}
+.message h2{font-size:clamp(1.6rem,4.2vw,4rem);min-height:1.2em;visibility:hidden}
+.transmission:is([data-stage="dialogue"],[data-stage="established"],[data-stage="wipe"]) .message h2{visibility:visible}
+.film-controls{z-index:3}
+.film-controls button{border-color:#f0dec077;background:#0b111baa;padding:.6rem .85rem}
+.flag{z-index:2;left:0;visibility:hidden;background:linear-gradient(116deg,#03070b 4%,#18242f 22%,#080e15 36%,#26323c 58%,#080d14 75%,#17242e 89%,#03070b)}
+.transmission[data-stage="wipe"] .flag{visibility:visible}
+@media(max-width:48rem){.message{bottom:max(17%,5.4rem)}.message h2{font-size:clamp(1.35rem,6.6vw,2.3rem)}.film-controls{bottom:max(1rem,env(safe-area-inset-bottom))}}
+
+.film-top{margin:0;color:#f0dec0;font-family:var(--serif, Georgia, serif);font-style:italic;letter-spacing:.09em;text-shadow:0 1px 6px #000,0 0 16px #000}

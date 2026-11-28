@@ -1,6 +1,6 @@
 import {test,expect} from "@playwright/test";
 test("chapter navigation, project notes and archive filters",async({page},info)=>{
- await page.goto("/");
+ await page.goto("/#home");
  for(const [width,height] of [[1920,1080],[1440,900],[1280,800],[768,1024],[390,844]]){
   await page.setViewportSize({width,height});
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);

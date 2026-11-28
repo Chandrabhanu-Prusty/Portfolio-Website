@@ -23,3 +23,10 @@ Use GitHub's documented public REST endpoint GET /users/Chandrabhanu-Prusty/repo
 
 ## Phase 01 display policy
 Project notes expose matched public repository descriptions, primary languages and links. Creative mappings describe proposed art direction. These views make no individual contribution, completion-date or proficiency claims. The route still excludes unverified personal milestones.
+
+## Phase 02 owner corrections
+HackQuinox 2.0 participation in February 2026 and Syrus participation approximately March 2026 are public. The Odoo offline finale records finalist qualification. These corrections supersede earlier pending participation notes.
+
+## Phase 04B–04E · Captain’s Log
+
+The Captain, The Craft, The Alliances and Beyond the Horizon use first-person editorial copy grounded in the portfolio profile and existing public records. The alliance entry includes GDG on Campus operations in August 2025, Organizer from August 2026, and ISA-VESIT Junior Software Developer from June 2026. The phase brief confirms the two current roles. Existing detailed milestones remain in the journey chapter. The résumé is exposed as an owner-supplied document and is not used to introduce additional public claims in the journal.

@@ -1,0 +1,142 @@
+{
+  "brook-normal": {
+    "src": "/characters/crew/normal/brook-normal.webp",
+    "width": 480,
+    "height": 960,
+    "footX": 64.91,
+    "footY": 98.84
+  },
+  "chopper-normal": {
+    "src": "/characters/crew/normal/chopper-normal.webp",
+    "width": 688,
+    "height": 960,
+    "footX": 42.16,
+    "footY": 99.47
+  },
+  "franky-normal": {
+    "src": "/characters/crew/normal/franky-normal.webp",
+    "width": 744,
+    "height": 960,
+    "footX": 66.22,
+    "footY": 99.32
+  },
+  "jinbe-normal": {
+    "src": "/characters/crew/normal/jinbe-normal.webp",
+    "width": 935,
+    "height": 960,
+    "footX": 72.04,
+    "footY": 99.41
+  },
+  "luffy-normal": {
+    "src": "/characters/crew/normal/luffy-normal.webp",
+    "width": 392,
+    "height": 960,
+    "footX": 78.94,
+    "footY": 99.48
+  },
+  "nami-normal": {
+    "src": "/characters/crew/normal/nami-normal.webp",
+    "width": 554,
+    "height": 960,
+    "footX": 79.71,
+    "footY": 99.39
+  },
+  "robin-normal": {
+    "src": "/characters/crew/normal/robin-normal.webp",
+    "width": 366,
+    "height": 960,
+    "footX": 63.5,
+    "footY": 99.33
+  },
+  "sanji-normal": {
+    "src": "/characters/crew/normal/sanji-normal.webp",
+    "width": 309,
+    "height": 960,
+    "footX": 83.43,
+    "footY": 99.08
+  },
+  "usopp-normal": {
+    "src": "/characters/crew/normal/usopp-normal.webp",
+    "width": 665,
+    "height": 960,
+    "footX": 50.61,
+    "footY": 99.33
+  },
+  "zoro-normal": {
+    "src": "/characters/crew/normal/zoro-normal.webp",
+    "width": 401,
+    "height": 960,
+    "footX": 82.0,
+    "footY": 99.37
+  },
+  "brook-powered": {
+    "src": "/characters/crew/powered/brook-powered.webp",
+    "width": 802,
+    "height": 960,
+    "footX": 78.81,
+    "footY": 98.84
+  },
+  "chopper-powered": {
+    "src": "/characters/crew/powered/chopper-powered.webp",
+    "width": 711,
+    "height": 960,
+    "footX": 30.16,
+    "footY": 99.42
+  },
+  "franky-powered": {
+    "src": "/characters/crew/powered/franky-powered.webp",
+    "width": 1100,
+    "height": 953,
+    "footX": 37.42,
+    "footY": 99.74
+  },
+  "jinbe-powered": {
+    "src": "/characters/crew/powered/jinbe-powered.webp",
+    "width": 975,
+    "height": 960,
+    "footX": 68.65,
+    "footY": 99.41
+  },
+  "luffy-powered": {
+    "src": "/characters/crew/powered/luffy-powered.webp",
+    "width": 414,
+    "height": 960,
+    "footX": 77.82,
+    "footY": 99.35
+  },
+  "nami-powered": {
+    "src": "/characters/crew/powered/nami-powered.webp",
+    "width": 643,
+    "height": 960,
+    "footX": 68.59,
+    "footY": 99.39
+  },
+  "robin-powered": {
+    "src": "/characters/crew/powered/robin-powered.webp",
+    "width": 1100,
+    "height": 831,
+    "footX": 50.93,
+    "footY": 99.55
+  },
+  "sanji-powered": {
+    "src": "/characters/crew/powered/sanji-powered.webp",
+    "width": 330,
+    "height": 960,
+    "footX": 78.88,
+    "footY": 99.31
+  },
+  "usopp-powered": {
+    "src": "/characters/crew/powered/usopp-powered.webp",
+    "width": 650,
+    "height": 960,
+    "footX": 34.9,
+    "footY": 99.36
+  },
+  "zoro-powered": {
+    "src": "/characters/crew/powered/zoro-powered.webp",
+    "width": 770,
+    "height": 960,
+    "footX": 68.62,
+    "footY": 99.32
+  }
+}

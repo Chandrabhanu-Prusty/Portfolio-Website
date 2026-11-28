@@ -10,7 +10,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 # Persistent portfolio instructions
 
-Applies to Codex, Antigravity and other coding agents. Read DESIGN.md, ARCHITECTURE.md, CONTENT.md, ASSETS.md and ROADMAP.md before changes. Implement only the requested phase; stop after Phase 00. Preserve existing user work and the generated Next block above. Use npm and strict TypeScript. No unapproved packages, scripts, forced dependency resolutions or Anime.js.
+Applies to Codex, Antigravity and other coding agents. Read DESIGN.md, ARCHITECTURE.md, CONTENT.md, ASSETS.md and ROADMAP.md before changes. Implement only the requested phase. The owner reviews each cinematic chapter before final approval. Preserve existing user work and the generated Next block above. Use npm and strict TypeScript. No unapproved packages, scripts, forced dependency resolutions or Anime.js.
 
 Keep facts in typed data; distinguish owner-provided, independently verified, proposed and pending evidence. Do not fabricate dates, URLs, contributions, rankings, skill percentages or resume content. Exclude Tech Sprint and GDG Mumbai Hackathon from public showcases. Project metadata must use documented public GitHub mechanisms; never equate repository timestamps with milestones.
 

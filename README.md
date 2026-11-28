@@ -29,3 +29,6 @@ Production build generates static `/` and default `/_not-found` routes. Lint exc
 
 ## Phase 01
 Open / for ten voyage chapters, /recruiter for the professional summary, and /projects/[slug] for repository notes. Run npm run check then npm run test:browser. See ROADMAP.md for phase status.
+
+## Phase 02 preview
+Visit / in a fresh tab session, use Skip Intro or Escape, then Replay Intro in the transmission strip. Chapter fragments and reduced motion bypass autoplay. The cinematic review tests capture two screenshots and a WebM for each browser profile. Configure approved media in data/transmission.ts following ASSETS.md.

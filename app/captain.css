@@ -1,0 +1,175 @@
+#main > #home + .captain {
+  position:relative;
+  padding:0;
+  color:#ffe8c3;
+  background:#29190f;
+}
+.cabin-stage {
+  position:relative;
+  isolation:isolate;
+  overflow:clip;
+  padding:clamp(2.25rem,4.5vw,5rem) clamp(2rem,6vw,7rem) 2rem;
+  max-width:120rem;
+  margin:auto;
+}
+.cabin-backdrop,.cabin-sun,.cabin-stage::after {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+}
+.cabin-backdrop {object-fit:cover;object-position:49% center;z-index:-3}
+.cabin-stage::after {
+  content:"";
+  z-index:-1;
+  background:linear-gradient(180deg,#1c120b55 0%,transparent 24%,transparent 68%,#1b140ff0),
+    linear-gradient(90deg,#25140869,transparent 49%);
+}
+.cabin-sun {
+  z-index:-2;
+  background:radial-gradient(ellipse at 66% 30%,#ffdaa758,transparent 35%);
+  opacity:.42;
+}
+.cabin-sun::after {
+  content:"";
+  position:absolute;inset:14% 13% 24% 46%;
+  background:
+    radial-gradient(circle at 29% 15%,#ffeaba70 0 1px,transparent 2px),
+    radial-gradient(circle at 61% 26%,#ffeaba83 0 1px,transparent 2px),
+    radial-gradient(circle at 48% 42%,#fff0b96b 0 1px,transparent 2.5px),
+    radial-gradient(circle at 42% 65%,#ffeaba65 0 1px,transparent 2px),
+    radial-gradient(circle at 66% 53%,#ffeaba60 0 1px,transparent 2px);
+}
+.captain-heading {margin:0 0 clamp(1rem,2vw,2.25rem);text-shadow:0 2px 12px #201208}
+.captain-heading small {color:#ffdfaa;letter-spacing:.17em;font-weight:700}
+.captain .captain-heading h2 {margin:.26rem 0 0;color:#fff1d6}
+.captain-layout {
+  display:grid;
+  grid-template-columns:minmax(0, .78fr) minmax(0,1.42fr);
+  align-items:end;
+  gap:clamp(1.75rem,5vw,6rem);
+}
+.captain-poster {width:min(100%,26.5rem);align-self:start;justify-self:start;margin-left:clamp(0rem,2vw,2rem)}
+.captain-poster-link {
+  position:relative;display:block;
+  filter:drop-shadow(4px 10px 10px #221006aa);
+}
+.captain-poster img {display:block;width:100%;height:auto}
+.captain-expand {
+  position:absolute;right:.65rem;bottom:.65rem;
+  display:flex;align-items:center;gap:.45rem;
+  min-height:44px;padding:.45rem .7rem;background:#302318;color:#fff1d7;
+  font:600 .86rem/1.4 var(--sans);
+}
+.captain-desk {min-width:0;align-self:end;padding-top:clamp(6rem,12vw,14rem)}
+.captain-logbook {color:#2d2116}
+.logbook-spread {position:relative;perspective:1000px}
+.logbook-spread::before {
+  content:"";position:absolute;inset:0;
+  background:url("/environments/the-captain/captain-logbook.webp") center / 100% 100% no-repeat;
+  filter:drop-shadow(0 12px 9px #1b0e0abb);
+}
+.logbook-entry {
+  position:relative; display:grid; grid-template-columns:1fr 1fr;
+  gap:13%; align-items:start;
+  padding:8% 13% 11%;
+  font:normal clamp(1rem,1.18vw,1.25rem)/1.42 var(--serif);
+  min-height:clamp(16.5rem,26vw,25.5rem);
+}
+.logbook-entry[hidden],.logbook-controls[hidden] {display:none}
+.logbook-entry h3 {font-size:clamp(1.55rem,2.6vw,2.8rem);text-wrap:balance;margin:0 0 .55rem}
+.logbook-entry h4 {margin:.25rem 0 .45rem;font:700 .83em/1.4 var(--sans)}
+.logbook-entry p {margin:0}
+.logbook-entry a {display:inline-flex;align-items:center;gap:.3rem;margin-top:.5rem}
+.logbook-roles {margin:0;font:normal max(.94rem,.83em)/1.32 var(--sans)}
+.logbook-roles dt {font-weight:700}
+.logbook-roles dd {margin:0 0 .36rem}
+.logbook-turn {
+  position:absolute;inset:4% 7% 11% 50%;pointer-events:none;
+  transform-origin:left center;opacity:0;
+  background:#e6c99a url("/environments/the-captain/parchment-texture.webp") center/cover;
+  box-shadow:0 7px 22px #482b1f55;border-radius:1% 4% 5% 0;
+}
+.logbook-controls {display:flex;justify-content:center;align-items:center;gap:.45rem;margin:.38rem 0 0}
+.logbook-controls :is(button,select) {
+  color:#ffeaca;background:#392719;font:1rem/1.3 var(--sans);
+  border:1px solid #ad8658;min-height:44px;padding:.35rem .65rem;
+}
+.logbook-controls button {min-width:44px;display:grid;place-items:center}
+.logbook-controls button:disabled {opacity:.5;cursor:default}
+.captain-dossier {width:fit-content;margin:.55rem 4% 0 auto;text-shadow:0 1px 4px #170c05}
+.captain-dossier summary {display:flex;align-items:center;gap:.7rem;list-style:none;font:1.4rem/1.2 var(--serif)}
+.captain-dossier summary::-webkit-details-marker {display:none}
+.captain-dossier summary img {width:clamp(5.75rem,10vw,10rem);height:auto;filter:drop-shadow(0 5px 4px #0009)}
+.captain-dossier small {display:block;color:#f6d7a9;margin-top:.25rem;font:normal .81rem var(--sans);text-decoration:underline;text-underline-offset:3px}
+.resume-actions {display:flex;flex-wrap:wrap;gap:.1rem 1.1rem;margin:.35rem 0}
+.resume-actions a,.captain-links :is(a,span) {display:inline-flex;align-items:center;gap:.35rem;min-height:40px}
+.captain-links {
+  display:flex;flex-wrap:wrap;align-items:center;gap:0 clamp(1rem,2vw,2rem);
+  padding-right:5rem;margin-top:clamp(.7rem,2vw,1.75rem);
+  color:#ffedcf;font-size:.91rem;
+}
+.captain-links a:hover,.resume-actions a:hover {text-decoration-thickness:2px}
+.captain-viewer {
+  position:fixed;inset:0;margin:auto;padding:1rem;
+  border:1px solid #a98758;background:#241a12;color:#fff1d7;
+  max-width:calc(100vw - 1.5rem);max-height:calc(100dvh - 1.5rem);
+}
+.captain-viewer::backdrop {background:#17110ced}
+.captain-viewer form {display:flex;justify-content:flex-end}
+.captain-viewer button {display:grid;place-items:center;min-width:44px;min-height:44px;border:1px solid #ad8a5e;background:#392b20;color:inherit}
+.captain-viewer .captain-portrait-toggle {padding:.25rem .75rem;margin:-44px 54px .65rem 0}
+.captain-viewer img {width:auto;max-width:100%;max-height:calc(100dvh - 6.5rem);object-fit:contain;margin:auto}
+#main > .captain + #journey {background:linear-gradient(#bcaa86,#e0ebe4 8rem)}
+@media (max-width:62rem) {
+  .cabin-stage {padding-inline:clamp(1.25rem,4vw,3rem)}
+  .captain-layout {grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:1.4rem}
+  .logbook-entry {gap:11%;padding-inline:12%;min-height:16rem}
+  .logbook-roles {font-size:.91rem}
+}
+@media (max-width:46rem) {
+  .cabin-stage {padding-inline:1.15rem}
+  .cabin-backdrop {height:47rem;object-position:31% center;mask-image:linear-gradient(#000 78%,transparent)}
+  .cabin-stage::after {background:linear-gradient(#24160955,transparent 9%,transparent 33%,#21160c5c 70%,#1a100b)}
+  .cabin-sun {height:38rem}
+  .captain-layout {grid-template-columns:1fr}
+  .captain-poster {width:min(86%,23rem);margin:0;justify-self:center}
+  .captain-desk {padding-top:.75rem}
+  .captain-dossier {margin:.75rem 0 0}
+  .captain-links {padding-right:0}
+}
+@media (max-width:33rem) {
+  .logbook-spread::before {
+    position:relative;display:block;inset:auto;
+    width:min(58%,13rem);aspect-ratio:1300/644;margin:0 auto -.45rem;
+    background-size:contain;
+  }
+  .logbook-entry {
+    min-height:0;grid-template-columns:1fr;gap:.6rem;
+    margin-top:0;padding:2rem 1.55rem 1.5rem;
+    background:linear-gradient(#fff4db1c,#f7e5c5a8),url("/environments/the-captain/parchment-texture.webp") center/cover;
+    border:solid #83532f;border-width:1px 1px 4px;border-radius:18% 18% 2% 2% / 7% 7% 2% 2%;
+  }
+}
+.captain-logbook[data-enhanced=false] .logbook-spread::before {display:none}
+.captain-logbook[data-enhanced=false] .logbook-entry {
+  min-height:0;margin-bottom:.65rem;padding:clamp(1.3rem,4vw,2rem);
+  background:#f0d8b4 url("/environments/the-captain/parchment-texture.webp") center/cover;
+}
+@media (prefers-reduced-motion:no-preference) and (hover:hover) {
+  .captain-poster-link {transition:transform .23s ease-out,filter .23s ease-out}
+  .captain-poster-link:hover {
+    transform:perspective(1000px) rotateX(var(--paper-x,0deg)) rotateY(var(--paper-y,0deg));
+    filter:drop-shadow(7px 13px 12px #211006cb);
+  }
+}
+@supports (animation-timeline:view()) {
+  @media (prefers-reduced-motion:no-preference) {
+    .cabin-sun::after {translate:var(--cabin-light-x,0px) var(--cabin-light-y,0px);transition:translate .7s ease-out}
+    .cabin-sun {animation:cabin-light auto ease-in-out both;animation-timeline:view()}
+    .captain-heading {animation:cabin-arrival auto ease-out both;animation-timeline:view();animation-range:entry 0% entry 90%}
+    @keyframes cabin-light {0%,100% {opacity:.33;transform:translate(-5px,-2px)} 52% {opacity:.68;transform:translate(8px,4px)}}
+    @keyframes cabin-arrival {from {opacity:.78;transform:translateY(12px)} to {opacity:1;transform:translateY(0)}}
+  }
+}

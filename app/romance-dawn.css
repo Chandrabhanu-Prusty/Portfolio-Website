@@ -1,0 +1,201 @@
+.romance-dawn {
+  position: relative;
+  isolation: isolate;
+  container-type: size;
+  height: max(42rem, calc(100svh - 7rem));
+  overflow: clip;
+  color: #fff3d7;
+}
+.deck-world, .crew-effects {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.deck-world {
+  background: url('/environments/romance-dawn/sunny-deck-layer.webp') center / cover,
+              url('/environments/romance-dawn/sunrise-ocean.webp') center / cover, #4a4941;
+}
+.romance-dawn[data-deck-fallback] .deck-world {
+  background: #383a39 url('/environments/romance-dawn/sunny-deck.webp') center / cover;
+}
+.mast-plane {
+  position: absolute; top: 50%; left: 50%;
+  width: max(100cqw, 235.85cqh); aspect-ratio: 3168/1344;
+  transform: translate(-50%, -50%);
+}
+.deck-flag {
+  position: absolute; left: 50.7%; top: 4%; width: 8.8%; aspect-ratio: 1705/1098;
+  background: url('/environments/romance-dawn/straw-hat-flag.webp') center / contain no-repeat;
+}
+.dawn-heading, .dawn-footer {position:absolute; z-index:2; left:0; width:100%}
+.dawn-heading {
+  top:0; padding:clamp(1.4rem,3.2vh,3rem) var(--gap) 4rem;
+  background:radial-gradient(ellipse at top left,#221b16eb 0%,#2c241d96 30%,transparent 72%);
+  pointer-events:none; text-shadow:0 2px 8px #302014;
+}
+.dawn-heading small {text-transform:uppercase; letter-spacing:.2em; font-weight:bold}
+.dawn-heading small span {padding:0 .5em; color:#edc17c}
+.dawn-heading h1 {font-size:clamp(3.3rem,5.5vw,6.8rem); line-height:1; margin:.1em 0; font-variant:small-caps}
+.dawn-heading blockquote {font:italic clamp(1rem,1.38vw,1.55rem)/1.45 var(--serif)}
+.crew-stage {
+  position:absolute; left:1%; right:1%; top:21%; bottom:13%;
+  list-style:none; padding:0; margin:0; isolation:isolate; container-type:size; pointer-events:none;
+}
+.crew-member {
+  position:absolute; left:calc(var(--x)*1%); top:calc(var(--y)*1%);
+  height:min(calc(var(--height)*1cqh),calc(var(--height)*.46cqw)); width:0;
+}
+.crew-figure {
+  position:absolute; height:100%; aspect-ratio:var(--ratio); transform:translate(var(--foot-x),var(--foot-y));
+  background:var(--art) center / contain no-repeat;
+}
+.crew-shadow {
+  position:absolute; width:max(1.2rem,calc(var(--ratio)*var(--height)*.52cqh)); height:5%;
+  transform:translate(-48%,-50%) skewX(-32deg);
+  border-radius:50%; background:radial-gradient(ellipse,#3a201baa 0%,#4b2b1a47 46%,transparent 72%);
+}
+.crew-hit {position:absolute; inset:0; clip-path:var(--hit); pointer-events:auto}
+.dawn-footer {
+  bottom:0; display:flex; align-items:end; justify-content:space-between; gap:1rem;
+  padding:3.5rem max(9.5rem,8vw) 1.3rem var(--gap);
+  background:linear-gradient(0deg,#161b20fa,#231c19df 50%,transparent);
+}
+.dawn-footer strong {display:block; font:small-caps clamp(1.7rem,2.8vw,3.4rem)/1.1 var(--serif); letter-spacing:.025em}
+.dawn-footer p {font-size:clamp(.88rem,1.08vw,1.1rem); margin:.4rem 0 0}
+.dawn-actions {display:grid; justify-items:start; gap:.35rem}
+.voyage-link {
+  display:inline-flex; align-items:center; gap:1rem; padding:.42rem 1rem; white-space:nowrap;
+  background:#f7dfaa; color:#2e261a; font-weight:600; text-decoration:none;
+}
+.voyage-link:hover {background:#fff0c9}
+.dawn-links {display:flex; gap:1rem}
+.dawn-links a {display:flex; align-items:center; gap:.2rem; font-size:.84rem}
+.dawn-links svg {width:.85rem; height:.85rem}
+@media (max-aspect-ratio:1/1) {
+  .romance-dawn {height:max(42rem,calc(100svh - 7rem))}
+  .crew-stage {inset:22% 3% 25%}
+  .crew-member {
+    left:calc(var(--px)*1%); top:calc(var(--py)*1%);
+    height:min(calc(var(--ph)*1cqh),calc(var(--ph)*1.02cqw));
+  }
+  .dawn-heading {padding-bottom:2rem;background:linear-gradient(0deg,transparent,#251e19c9 75%)}
+  .deck-flag {top:2%; width:6%}
+  .dawn-footer {align-items:start;flex-direction:column; gap:.65rem; padding:3rem var(--gap) 1rem}
+  .dawn-actions {display:flex; flex-wrap:wrap; gap:1rem;align-items:center}
+}
+
+@media (max-aspect-ratio:1/1) {
+  #home.romance-dawn {background:#211d1a}
+  .deck-world {
+    inset:0 0 18%;
+    container-type:size;
+    mask-image:linear-gradient(black 88%,transparent);
+  }
+  .dawn-heading h1 {font-size:clamp(2.7rem,10.9vw,5rem)}
+  .dawn-heading {padding-top:1.3rem}
+  .deck-flag {left:53%;top:20%;width:7.5%}
+  .dawn-footer {background:linear-gradient(0deg,#171b20 45%,transparent)}
+}
+
+.awakening-art,.crew-control,.crew-control svg {position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.awakening-art {visibility:hidden;pointer-events:none}
+.crew-member[data-painted] .awakening-art {visibility:visible}
+.crew-member[data-painted] .crew-figure {background-image:none}
+.crew-control {background:transparent;border:0;padding:0;pointer-events:none;touch-action:pan-y pinch-zoom}
+.crew-control svg {pointer-events:none}
+.crew-control:enabled path {pointer-events:fill;fill:transparent;cursor:pointer}
+.crew-control:disabled {visibility:hidden}
+.crew-control:focus-visible {outline:2px dashed #ffebb3;outline-offset:4px;border-radius:40%;filter:drop-shadow(0 0 2px #312311)}
+.haki-edge {stroke:var(--energy);stroke-width:1.2;stroke-dasharray:14 5 3 7;opacity:0}
+.ink-effects {pointer-events:none}
+.crew-caption {position:absolute;z-index:2;right:var(--gap);top:1.3rem;max-width:42%;pointer-events:none;text-align:right;color:#fff2d8;text-shadow:0 1px 4px #21180e,0 2px 8px #21180e;font:italic 1rem/1.35 var(--serif)}
+.crew-caption:empty {display:none}
+.crew-caption strong {display:block;font:small-caps 1.55rem/1.1 var(--serif)}
+.dawn-footer {pointer-events:none}
+.dawn-footer a {pointer-events:auto}
+@media(max-aspect-ratio:1/1){.crew-caption {top:17%;max-width:85%;font-size:.9rem}.crew-caption strong {font-size:1.1rem}}
+.crew-caption {
+  padding:.27rem .65rem;
+  background:linear-gradient(95deg,#241c17df,#30271dc9);
+  border-inline-start:2px solid #d9b679;
+  font: .95rem/1.45 var(--serif);
+  text-shadow:none;
+}
+@media(max-aspect-ratio:1/1) {
+  .crew-caption {position:static;display:table;width:fit-content;max-width:100%;margin-top:.55rem;text-align:left;font-size:.85rem}
+  .crew-caption:empty {display:none}
+}
+/* The sea sits behind a shared ship coordinate space. The text remains fixed. */
+.ship-space,.dawn-sea {position:absolute;inset:0;pointer-events:none}
+.ship-space {z-index:1;transform-origin:50% 72%}
+.dawn-sea {
+  background:#655647 url('/environments/romance-dawn/sunrise-ocean.webp') center / cover;
+}
+.deck-world {background:url('/environments/romance-dawn/sunny-deck-layer.webp') center / cover}
+.sea-paint,.flag-cloth {position:absolute;inset:0;width:100%;height:100%;visibility:hidden}
+.flag-cloth {inset:-3.2% 0 auto;height:106.4%}
+[data-paint] .sea-paint,[data-paint] .flag-cloth {visibility:visible}
+[data-paint] .deck-flag {background:none}
+.dawn-haze {
+  position:absolute;inset:-2%;opacity:.65;
+  background:radial-gradient(ellipse at 0 36%,#ffe2a533,transparent 49%),
+    conic-gradient(from 46deg at -10% 36%,transparent 0deg,#fff0c214 13deg,transparent 23deg,#ffecc411 30deg,transparent 40deg);
+}
+.romance-dawn[data-deck-fallback] .deck-flag {display:none}
+.romance-dawn[data-deck-fallback] .dawn-haze {display:none}
+.dawn-heading h1 {letter-spacing:-.028em}
+.dawn-heading blockquote {color:#ffedce}
+.dawn-footer {padding-bottom:2.1rem}
+.dawn-links {gap:.9rem}
+.dawn-motion {
+  position:absolute;z-index:3;bottom:.45rem;left:var(--gap);
+  color:#fae1b4;background:transparent;border:0;
+  padding:.1rem 0;font:normal .76rem/1.4 var(--sans);
+  text-decoration:underline;text-underline-offset:.22em;
+}
+.dawn-motion[hidden] {display:none}
+.romance-dawn::after {
+  content:"";position:absolute;inset:auto 0 0;height:.42rem;z-index:2;pointer-events:none;
+  background:linear-gradient(0deg,#b98254,#b9825400);
+}
+#main > #home + #about {
+  background:linear-gradient(180deg,#d7b585 0,#f1e4c9 10rem);
+}
+.crew-reflection {
+  --light-x:0%;--light-y:0%;--light-w:calc(var(--ratio)*var(--height)*1.1cqh);--light-h:2rem;
+  position:absolute;left:var(--light-x);top:var(--light-y);
+  width:clamp(3.5rem,var(--light-w),12rem);height:var(--light-h);
+  transform:translate(-50%,-60%);opacity:0;transition:opacity .42s ease;
+  background:radial-gradient(ellipse,color-mix(in srgb,var(--energy) 48%,transparent),transparent 72%);
+}
+.crew-member:is([data-state=awakening],[data-state=powered]) .crew-reflection {opacity:.78}
+[data-crew=luffy] .crew-reflection,[data-crew=jinbe] .crew-reflection {
+  background:repeating-radial-gradient(ellipse,color-mix(in srgb,var(--energy) 32%,transparent) 0 8%,transparent 13% 25%);
+  mask-image:radial-gradient(ellipse,#000 10%,transparent 72%);
+}
+[data-crew=zoro] .crew-reflection {--light-h:5rem;transform:translate(-71%,-70%) rotate(-24deg)}
+[data-crew=nami] .crew-reflection {--light-h:6rem;--light-y:-45%;box-shadow:inset 0 0 3rem #27344955;border-radius:50%}
+[data-crew=usopp] .crew-reflection {--light-h:3.5rem;transform:translate(-68%,-75%) skewX(-38deg)}
+[data-crew=sanji] .crew-reflection {--light-w:4.8rem;--light-h:2.2rem;transform:translate(-37%,-68%)}
+[data-crew=chopper] .crew-reflection {--light-w:9rem;--light-h:2.3rem}
+[data-crew=chopper][data-state=powered] .crew-reflection {opacity:.12}
+[data-crew=robin] .crew-reflection {--light-w:12rem;--light-h:4.5rem;background:radial-gradient(ellipse,#35204785,transparent 72%)}
+[data-crew=franky] .crew-reflection {--light-h:2rem;transform:translate(-38%,-66%) skewX(-25deg)}
+[data-crew=brook] .crew-reflection {--light-h:4rem;--light-y:-12%;transform:translate(-73%,-65%)}
+[data-crew=jinbe] .crew-reflection {--light-h:3rem;transform:translate(-31%,-68%)}
+[data-environment=running] [data-crew=luffy][data-state=normal] .crew-figure,
+[data-environment=running] [data-crew=brook][data-state=normal] .crew-figure {
+  animation:deck-breath 6.4s ease-in-out infinite;
+  transform-origin:calc(-1 * var(--foot-x)) calc(-1 * var(--foot-y));
+}
+[data-environment=running] [data-crew=brook][data-state=normal] .crew-figure {animation-delay:-2.8s}
+@keyframes deck-breath {0%,100% {scale:1} 50% {scale:1 1.004}}
+@media (max-aspect-ratio:1/1) {
+  .dawn-sea {inset:0 0 18%;mask-image:linear-gradient(black 88%,transparent)}
+  .dawn-footer {padding-bottom:2rem}
+}
+@media (prefers-reduced-motion:reduce) {
+  .crew-reflection {transition:none}
+}
+
+[data-paint-quality=light] .sea-paint {opacity:.7}
