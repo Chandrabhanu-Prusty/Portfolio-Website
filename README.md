@@ -1,6 +1,6 @@
 # Chandrabhanu Prusty — The Grand Line
 
-Phase 00 project foundation. Local Next.js App Router portfolio; no deployment or final cinematic scene in this phase.
+Next.js App Router portfolio with the Romance Dawn homepage, Captain’s Cabin and a real-time 3D prototype in The Grand Line chapter.
 
 ## Setup
 Use npm with the lockfile. Node >=20.9 is required by Next; use a maintained Node LTS. Run `npm ci`, then `npm run dev` and open http://localhost:3000. For production run `npm run build`, then `npm start`.
@@ -16,7 +16,7 @@ Use npm with the lockfile. Node >=20.9 is required by Next; use a maintained Nod
 Install the browser once with `npx playwright install chromium` if absent. No API keys or environment variables are required. No GitHub request runs at build or page load.
 
 ## Working rules
-Read AGENTS.md, DESIGN.md, ARCHITECTURE.md, CONTENT.md, ASSETS.md and ROADMAP.md. Read installed Next docs before coding. Edit data records rather than duplicating facts in scenes. Keep evidence and date precision explicit. Add project/achievement milestones to extend normalized journey; test joins and publication rules. Preserve user edits and never commit secrets. Strict Phase 00 scope: dependencies are prepared, heavy engines are not loaded in the page.
+Read AGENTS.md, DESIGN.md, ARCHITECTURE.md, CONTENT.md, ASSETS.md and ROADMAP.md. Read installed Next docs before coding. Edit data records rather than duplicating facts in scenes. Keep evidence and date precision explicit. Add project/achievement milestones to extend normalized journey; test joins and publication rules. Preserve user edits and never commit secrets. Preserve the chapter boundaries. The Grand Line uses a dynamically imported renderer confined to its chapter.
 
 ## Skills
 Used: design-taste-frontend (direction), impeccable (context/craft guidance), vercel-react-best-practices (server boundaries), gsap-react and gsap-scrolltrigger (future ownership/cleanup planning), motion (ownership guidance), playwright-cli (browser workflow), sites (local-only routing). No Three.js skill was installed; official R3F documentation supplies compatibility guidance. Web Design Guidelines is installed but no full compliance audit is claimed. Final visual design reviews and cinematic gates belong to later implementation phases.
@@ -32,3 +32,9 @@ Open / for ten voyage chapters, /recruiter for the professional summary, and /pr
 
 ## Phase 02 preview
 Visit / in a fresh tab session, use Skip Intro or Escape, then Replay Intro in the transmission strip. Chapter fragments and reduced motion bypass autoplay. The cinematic review tests capture two screenshots and a WebM for each browser profile. Configure approved media in data/transmission.ts following ASSETS.md.
+
+## Phase 05B–05D preview
+
+Open `/#journey` and scroll until the world is visible. Use the Camera menu to inspect the overview, three-quarter aerial view, Going Merry, the central passage and Dawn coast. Start the demo with **Play sailing**, then use **Pause sailing** to stop the ship and water. The chart and chronology are available as HTML below the viewport. See ASSETS.md for the model credit and the status of its source terms.
+
+Going Merry stays throughout the 3D journey. The painted Thousand Sunny homepage is a separate chapter. Phase 05E decoration awaits approval of the geography.

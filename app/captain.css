@@ -133,7 +133,6 @@
 .captain-viewer button {display:grid;place-items:center;min-width:44px;min-height:44px;border:1px solid #ad8a5e;background:#392b20;color:inherit}
 .captain-viewer .captain-portrait-toggle {padding:.25rem .75rem;margin:-44px 54px .65rem 0}
 .captain-viewer img {width:auto;max-width:100%;max-height:calc(100dvh - 6.5rem);object-fit:contain;margin:auto}
-#main > .captain + #journey {background:linear-gradient(#bcaa86,#e0ebe4 8rem)}
 @media (max-width:62rem) {
   .cabin-stage {padding-inline:clamp(1.25rem,4vw,3rem)}
   .captain-layout {grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:1.4rem}

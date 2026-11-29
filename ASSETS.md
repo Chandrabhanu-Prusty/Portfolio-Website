@@ -5,7 +5,8 @@
 | Captain portraits | Approved | Wanted poster and optional photo in the lightbox. |
 | Anime portrait and powered forms | Missing | Commission/original approved art; record rights |
 | Resume / dossier | Supplied | Cabin and Recruiter Mode link to the verified PDF. |
-| Going Merry / Thousand Sunny models | Missing | Approved licensed models, optimized glTF and static fallback |
+| Going Merry model | Owner supplied | Original GLB and texture-resized preview. See Phase 05 audit below. |
+| Grand Line reference art | Owner supplied | Four art references guide the procedural terrain. |
 | Ten Straw Hats | Supplied | See Romance Dawn inventory and rights status below |
 | Nine featured character cutouts | Missing | Match data/characters.ts; verify rights |
 | Ocean, islands, environments | Deferred | Original shaders/geometry, optimize mobile |
@@ -111,3 +112,22 @@ The owner approved public/portraits/captain-wanted.png (1622 × 2453) and public
 Sources remain in public/environments/the-captain/ and public/portraits/. Derivatives sit alongside the sources and total 1,000,408 bytes against 37,972,662 source bytes. The logbook and dossier have real transparent padding and edges. Only the transparent padding was trimmed. The poster's full design and portrait were preserved. Phones use a parchment reading surface below the book illustration. The painted cabin has a single integrated porthole and desk, so the wood and furniture remain fixed.
 
 public/documents/resume.pdf is 116,064 bytes. Strict local PDF parsing confirmed two unencrypted pages with extractable text. The dossier opens the supplied file in a new tab or downloads it as Chandrabhanu-Prusty-Resume.pdf. The file stays in its owner-supplied location.
+
+## Phase 05A–05D · Grand Line
+
+| Supplied asset under `public/environments/grand-line/` | Size | Role |
+|---|---:|---|
+| `world-reference.png` | 3168 × 1344 · 8,222,788 B | Primary artistic layout, light and colour reference |
+| `world-heightmap-reference.png` | 2048 × 2048 · 4,513,983 B | Grayscale landform and coast reference |
+| `world-terrain-reference.png` | 3172 × 1344 · 4,746,895 B | Grayscale ridge and geographic reference |
+| `world-colormap-reference.png` | 3172 × 1344 · 5,909,584 B | Coast and material-palette reference |
+
+All four PNGs were visually reviewed. Perspective, existing illumination, labels and watermark have no runtime terrain use. Source and public redistribution terms for the owner-supplied reference imagery are unverified.
+
+The source `public/models/ships/going-merry.glb` is 110,206,864 bytes (SHA-256 `45bd7f68cd1b0fdec6d203956a0f94feff136a940322a3cf77c3101964ab542a`). It contains 15 nodes, four indexed triangle meshes, four double-sided PBR materials, 126,929 vertices, 176,578 triangles and twelve embedded 4096 × 4096 PNGs (base colour, metallic/roughness and normal for each material). Smooth indexed geometry has usable normals, tangents and UVs. The GLB records [Oliver Edwards as author and its Sketchfab source](https://sketchfab.com/3d-models/the-going-merry-one-piece-game-ready-4b2cb678bf984c018dfa1936bd156c8d) and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The source page could not be independently read during this audit. The embedded grant is evidence for the model as attributed. Rights to the underlying One Piece design and imagery remain unverified.
+
+The original remains byte-for-byte intact. The scene loads `going-merry-preview.glb` (13,250,500 bytes, 88% smaller). The preview keeps full indexed geometry and bindings and re-encodes square base colour maps at 1536 px and metallic/roughness and normal maps at 1024 px using high-quality full-chroma JPEG. The GLB retains its author and license metadata and records the derivative. Chapter credits link to the source and license and disclose the texture changes. Keep the large original locally available for future derivative work. Confirm the redistribution rights before publishing the owner’s reference images or model.
+
+In the transformed GLB scene, the real vertex bounds are X −4.760 to 1.878, Y −1.232 to 3.918 and Z −2.833 to 1.030. The asset is Y-up with its ram figurehead toward +X and its original origin at (0, 0, 0). Runtime mapping centers X/Z by (1.441, 0.902), turns +X to +Z and scales uniformly to 17 units long, approximately 9.9 wide and 13.2 tall. It places sea level at source Y −0.61 so the keel remains submerged in the wave troughs. The four mesh nodes are material groups. Mast, flags, sails, rigging and wooden elements share mesh groups. Later cloth animation would require extracting isolated surfaces from an authorized derivative.
+
+The static fallback uses `world-preview.webp` (1280 × 581, 35,720 bytes) and `world-preview-compact.webp` (390 × 392, 10,250 bytes), captured from the procedural scene at landscape and phone framing. Both render without WebGL and are loaded below the fold.

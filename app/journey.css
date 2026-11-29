@@ -1,0 +1,97 @@
+#journey.journey {
+  padding: 0;
+  background: #102b38;
+  color: var(--paper);
+}
+
+.journey-heading {
+  padding-block: clamp(1.5rem, 3.2vw, 3.5rem) 1.05rem;
+}
+
+#journey::before {
+  content: "";
+  display: block;
+  height: clamp(1rem, 3vw, 3rem);
+  background: linear-gradient(#141710, #102b38);
+}
+
+.journey-heading small { color: #dbba7c; }
+#journey .journey-heading h2 { margin-bottom: .3em; }
+
+.journey-stage {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: clamp(365px, 63svh, 880px);
+  background: #28586e;
+}
+
+.journey-canvas, .journey-poster { position: absolute; inset: 0; }
+.journey-poster img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.journey-stage[data-status="loading"] .journey-canvas { opacity: 0; }
+
+.journey-status, .journey-retry {
+  position: absolute;
+  z-index: 1;
+  left: var(--gap);
+  bottom: 1.5rem;
+}
+
+.journey-status span {
+  display: inline-block;
+  padding: .5rem .75rem;
+  background: #102b38;
+  color: var(--paper);
+}
+
+.journey-stage[data-status="context-lost"] .journey-status { bottom: 5rem; }
+
+.journey-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem 1.4rem;
+  min-height: 4.4rem;
+  padding-block: .65rem;
+  border-bottom: 1px solid #f0dec039;
+}
+
+.journey-view-control, .journey-controls button, .journey-retry {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+}
+
+.journey-controls select, .journey-controls button, .journey-retry {
+  min-height: 44px;
+  padding: .45rem .7rem;
+  border: 1px solid #bca478;
+  background: #102b38;
+  color: #f0dec0;
+  touch-action: manipulation;
+}
+
+.journey-controls select:hover, .journey-controls button:hover:not(:disabled), .journey-retry:hover {
+  background: #234655;
+}
+
+.journey-controls button:disabled { opacity: .64; cursor: default; }
+.journey-chart { padding-block: .8rem 2rem; }
+.journey-chart summary { width: fit-content; padding-block: .5rem; }
+.journey-chart dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem 2rem; margin-block: .55rem 1.3rem; }
+.journey-chart dt { font-weight: bold; color: #dfc18c; }
+.journey-chart dd { margin: .25rem 0 0; }
+.journey-attribution { margin: .35rem 0 0; max-width: none; font-size: .84rem; }
+.journey-ledger { background: var(--daylight); color: var(--ink); padding-block: clamp(3rem, 6vw, 6rem); }
+
+@media (max-width: 48rem) {
+  .journey-stage { height: clamp(365px, 59svh, 620px); }
+  .journey-controls { column-gap: .7rem; align-items: end; }
+  .journey-view-control { display: grid; gap: .15rem; max-width: 100%; }
+  .journey-view-control svg { display: none; }
+  .journey-chart dl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem 1rem; }
+}
+
+@media (max-width: 24rem) {
+  .journey-chart dl { grid-template-columns: 1fr; }
+}

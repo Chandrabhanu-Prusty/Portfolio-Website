@@ -51,3 +51,6 @@ next-env.d.ts
 /.codex/
 /.gemini/
 /.impeccable/
+
+# Oversized raw source model (>100 MB GitHub limit; runtime uses going-merry-preview.glb)
+/public/models/ships/going-merry.glb

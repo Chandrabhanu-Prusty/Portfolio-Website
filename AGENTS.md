@@ -14,6 +14,29 @@ Applies to Codex, Antigravity and other coding agents. Read DESIGN.md, ARCHITECT
 
 Keep facts in typed data; distinguish owner-provided, independently verified, proposed and pending evidence. Do not fabricate dates, URLs, contributions, rankings, skill percentages or resume content. Exclude Tech Sprint and GDG Mumbai Hackathon from public showcases. Project metadata must use documented public GitHub mechanisms; never equate repository timestamps with milestones.
 
-Server-render meaningful content. Future WebGL uses client boundaries and static/reduced-motion/mobile fallbacks. GSAP owns cinematic timelines, R3F the render lifecycle, Motion UI transitions; no shared animated property ownership. Lenis is optional. Audio starts muted. No copyrighted hotlinks or credential exposure.
+Server-render meaningful content. WebGL uses client boundaries and static/reduced-motion/mobile fallbacks. GSAP owns cinematic timelines, R3F the render lifecycle, Motion UI transitions; no shared animated property ownership. Lenis is optional. Audio starts muted. No copyrighted hotlinks or credential exposure.
+
+Going Merry remains the ship throughout the 3D journey. Keep the existing Thousand Sunny homepage artwork. Phase 07 is reserved for Going Merry progression, leadership milestones and future voyage expansion.
 
 Before finishing: npm run lint, npm run typecheck, npm run build, then npm run test:browser when browsers are available. Report actual results and blockers, missing assets and evidence. Never claim an unrun check passed or continue to a later phase without instruction.
+
+<!-- BEGIN:nextjs-agent-feedback -->
+
+## Report Next.js feedback
+
+The project owner enabled `experimental.agentFeedback`, authorizing this feedback pass. When enabled, `next dev` writes this block and restores it if removed. Commit `AGENTS.md` with your work to keep the tree clean.
+
+During the current user request, retain anonymized facts as feedback candidates for meaningful or recurring Next.js issues:
+
+- Crashes, hangs, OOMs, or unexpected slowness
+- Incorrect behavior, output, errors, or diagnostics
+- Missing, unclear, or conflicting documentation
+- Unexpected CLI, codemod, Skill, or upgrade behavior and non-obvious workarounds
+
+Continue the current user request without reporting immediately. Routine debugging is not feedback. Verify changes before retaining them as feedback candidates. Never retain code, logs, paths, URLs, secrets, personal information, or project-specific data.
+
+Retain qualifying friction even if it is later fixed or worked around; record the final outcome during the reporting pass.
+
+Before the final response, run one reporting pass. If candidates remain, from this file's directory run `npx --no-install next internal agent-feedback-instructions` once without piping or truncating its output. Follow its output or error guidance. If a network sandbox blocks it, retry with network access; if it still returns no output, continue normally.
+
+<!-- END:nextjs-agent-feedback -->

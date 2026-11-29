@@ -57,7 +57,6 @@ export const experience = experienceSchema.array().parse([
       "precision": "month",
       "value": "2026-08"
     },
-    "current": true,
-    "ship": "sunny"
+    "current": true
   }
 ]);

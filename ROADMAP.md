@@ -11,10 +11,12 @@ Each remaining chapter receives a visual storyboard, asset preparation, implemen
 - 03D — Living Thousand Sunny environment. Implemented locally. Desktop rendering performance remains open.
 - 03E — Cinematic homepage integration. Implemented locally. Final visual approval pending.
 - 04A — The Captain MVP. Complete per owner.
-- 04B–04E — Immersive cabin, mounted Wanted poster, four-entry logbook and résumé dossier. Implemented locally. Owner visual approval pending.
-- 05 — 3D ocean prototype. Planned.
+- 04B–04E — Immersive cabin, mounted Wanted poster, four-entry logbook and résumé dossier. Corrections approved by owner.
+- 05A — World reference images and Going Merry model supplied by owner.
+- 05B–05D — Procedural six-region archipelago, ocean shader and Going Merry sailing prototype. Implemented locally, pending owner geography approval.
+- 05E — Environmental decoration. Awaits owner approval of the archipelago.
 - 06 — Dynamic Grand Line sailing journey. Planned.
-- 07 — Going Merry to Thousand Sunny evolution. Planned.
+- 07 — Going Merry progression, leadership milestones and future voyage expansion. Planned.
 - 08 — Devil Fruit Arsenal and Haki. Planned.
 - 09 — Character-specific project carousel. Planned.
 - 10 — Bounty Board and Poneglyph Archive. Planned.
