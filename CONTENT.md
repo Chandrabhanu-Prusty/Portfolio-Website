@@ -30,3 +30,9 @@ HackQuinox 2.0 participation in February 2026 and Syrus participation approximat
 ## Phase 04B–04E · Captain’s Log
 
 The Captain, The Craft, The Alliances and Beyond the Horizon use first-person editorial copy grounded in the portfolio profile and existing public records. The alliance entry includes GDG on Campus operations in August 2025, Organizer from August 2026, and ISA-VESIT Junior Software Developer from June 2026. The phase brief confirms the two current roles. Existing detailed milestones remain in the journey chapter. The résumé is exposed as an owner-supplied document and is not used to introduce additional public claims in the journal.
+
+## Phase 06 · Six-checkpoint voyage
+
+The owner-defined order is Birth, Schooling, Higher Secondary, College, ISA, and GDG. Birth and college use day precision. Schooling and higher secondary have no dates in the checkpoint registry. ISA uses June 2026. GDG uses the August 2026 Organizer milestone and includes the earlier August 2025 operations role.
+
+Education and role names come from the public content records. The owner-supplied résumé corroborates the CBSE marks and supplies the four-semester CGPA, ISA React and Flutter/Supabase work, workshop facilitation, and GDG leadership summary. The Phase 06 role title for ISA follows the existing portfolio and the owner's brief. The panel links to the public Project BEN repository and uses the résumé for the project summary. No internship, private contact details, unverified ranking, or new milestone dates are added.

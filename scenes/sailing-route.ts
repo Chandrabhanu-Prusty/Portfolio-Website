@@ -1,26 +1,47 @@
 import { CatmullRomCurve3, Vector3 } from "three";
 import { chartRegions, merry, sailingWaypoints } from "@/data/world";
+import { voyagePorts } from "@/data/voyage-ports";
 import { terrainHeight } from "@/lib/world-terrain";
 
-export const sailingRoute = new CatmullRomCurve3(
-  sailingWaypoints.map(([x, z]) => new Vector3(x, 0, z)),
-);
-sailingRoute.arcLengthDivisions = 640;
-export const routeLength = sailingRoute.getLength();
+function curve(points: readonly (readonly [number, number])[]) {
+  const path = new CatmullRomCurve3(points.map(([x, z]) => new Vector3(x, 0, z)));
+  path.arcLengthDivisions = 640;
+  return path;
+}
 
-export function auditRoute() {
+// The original inspection route remains available for terrain regression checks.
+export const sailingRoute = curve(sailingWaypoints);
+export const routeLength = sailingRoute.getLength();
+export const voyageLegs = voyagePorts.slice(1).map((port, index) => {
+  const path = curve([voyagePorts[index].dock, ...port.via, port.dock]);
+  const length = path.getLength();
+  return { path, length, duration: Math.max(3.5, length / 103 + 1.6) };
+});
+
+export function auditRoute(path = sailingRoute) {
   const clearance = Math.max(...chartRegions.map(region => region.clearance));
   const envelope = Math.hypot(merry.length, merry.width) / 2 + clearance;
   const location = new Vector3();
-  let shallowest = -32;
-  for (let d = 0; d <= routeLength + 2; d += 2) {
-    sailingRoute.getPointAt(Math.min(1, d / routeLength), location);
-    for (let radius = 0; radius <= envelope; radius += envelope / 4) {
-      for (let i = 0; i < 24; i++) {
-        const theta = i * Math.PI / 12;
-        shallowest = Math.max(shallowest, terrainHeight(location.x + radius * Math.cos(theta), location.z + radius * Math.sin(theta)));
+  const length = path.getLength();
+  const samples = Math.ceil(length / 2);
+  const offsets = Array.from({ length: 97 }, (_, i) => {
+    if (!i) return [0, 0];
+    const theta = (i - 1) % 24 * Math.PI / 12;
+    const radius = (1 + Math.floor((i - 1) / 24)) * envelope / 4;
+    return [radius * Math.cos(theta), radius * Math.sin(theta)];
+  });
+  let shallowest = -32, at = [0, 0];
+  for (let i = 0; i <= samples; i++) {
+    path.getPointAt(i / samples, location);
+    for (const [dx, dz] of offsets) {
+      const height = terrainHeight(location.x + dx, location.z + dz);
+      if (height > shallowest) {
+        shallowest = height;
+        at = [location.x, location.z];
       }
     }
   }
-  return { clearance, envelope, shallowest, navigable: shallowest <= -2.8 };
+  return { clearance, envelope, shallowest, at, navigable: shallowest <= -2.8 };
 }
+
+export const voyageRouteAudits = () => voyageLegs.map(({ path }) => auditRoute(path));

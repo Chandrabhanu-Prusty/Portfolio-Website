@@ -13,9 +13,9 @@ Each remaining chapter receives a visual storyboard, asset preparation, implemen
 - 04A — The Captain MVP. Complete per owner.
 - 04B–04E — Immersive cabin, mounted Wanted poster, four-entry logbook and résumé dossier. Corrections approved by owner.
 - 05A — World reference images and Going Merry model supplied by owner.
-- 05B–05D — Procedural six-region archipelago, ocean shader and Going Merry sailing prototype. Implemented locally, pending owner geography approval.
+- 05B–05D — Procedural six-region archipelago, ocean shader and Going Merry sailing prototype. Owner approved Going Merry, the ocean and sailing animation as the voyage foundation.
 - 05E — Environmental decoration. Awaits owner approval of the archipelago.
-- 06 — Dynamic Grand Line sailing journey. Planned.
+- 06 — Six-checkpoint cinematic life voyage. Implemented locally and pending owner visual approval.
 - 07 — Going Merry progression, leadership milestones and future voyage expansion. Planned.
 - 08 — Devil Fruit Arsenal and Haki. Planned.
 - 09 — Character-specific project carousel. Planned.

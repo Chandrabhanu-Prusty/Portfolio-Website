@@ -36,9 +36,10 @@ test("loads the ship on demand and pauses sailing when the canvas leaves the vie
   const camera = page.getByLabel("Camera", { exact: true });
   await camera.selectOption("follow");
   await expect(canvas).toHaveAttribute("data-view", "follow");
-  await page.getByRole("button", { name: "Play sailing" }).click();
-  await expect(page.getByRole("button", { name: "Pause sailing" })).toBeVisible();
-  await expect.poll(async () => Number(await canvas.getAttribute("data-progress")), { timeout: 15000 }).toBeGreaterThan(2);
+  await page.getByRole("button", { name: "Start voyage", exact: true }).click();
+  await expect(page.getByRole("button", { name: "Pause voyage" })).toBeVisible();
+  await page.mouse.move(8, 4);
+  await expect.poll(async () => Number(await canvas.getAttribute("data-progress")), { timeout: 46000 }).toBeGreaterThan(2);
   await page.evaluate(() => window.scrollTo({ top: 0, behavior: "instant" }));
   await expect(stage).toHaveAttribute("data-active", "false");
   const frame = await canvas.getAttribute("data-frames");
@@ -59,7 +60,7 @@ test("loads the ship on demand and pauses sailing when the canvas leaves the vie
     document.dispatchEvent(new Event("visibilitychange"));
   });
   await expect(stage).toHaveAttribute("data-active", "true");
-  await page.getByRole("button", { name: "Pause sailing" }).click();
+  await page.getByRole("button", { name: "Pause voyage" }).click();
   await expect(stage).toHaveAttribute("data-playing", "false");
   const position = await canvas.getAttribute("data-progress");
   await page.waitForTimeout(320);
@@ -90,7 +91,7 @@ test("reduced motion keeps the initial scene still and manual camera changes imm
   await expect(camera).toHaveValue("shore");
   await expect(canvas).toHaveAttribute("data-view", "shore");
   await expect(canvas).toHaveAttribute("data-settled", "true");
-  await expect(page.getByRole("button", { name: "Play sailing" })).toBeEnabled();
+  await expect(page.getByRole("button", { name: "Start voyage", exact: true })).toBeEnabled();
   await expect(canvas).toHaveAttribute("data-progress", "0.00");
 });
 
@@ -121,7 +122,7 @@ test("a missing ship leaves the world and timeline available", async ({ page }) 
   const stage = page.locator(".journey-stage");
   await stage.scrollIntoViewIfNeeded();
   await expect(stage).toHaveAttribute("data-status", "model-error", { timeout: 20000 });
-  await expect(page.getByRole("button", { name: "Play sailing" })).toBeDisabled();
+  await expect(page.getByRole("button", { name: "Start voyage", exact: true })).toBeDisabled();
   await page.getByLabel("Camera", { exact: true }).selectOption("aerial");
   await expect(stage.locator("canvas")).toHaveAttribute("data-view", "aerial");
   await expect(page.getByRole("heading", { name: "Ports of call" })).toBeAttached();

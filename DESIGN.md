@@ -75,3 +75,9 @@ The owner’s cabin painting frames the Wanted poster against the open left wall
 The cabin’s dark exit opens to a deep ocean-blue header above the full-width 3D stage. The atlas reads west to east, with Dawn Island’s soft green hills and East Blue's fractured coast to the west and a paired terracotta escarpment at the center. The Engineering Kingdom basin and Alliance harbour shelves sit east of the passage. Offshore silhouettes soften through blue haze, with volcanic rock, snow and tropical outliers separated by open water.
 
 Shallows shift from blue to turquoise and break at irregular sand and rock edges. Warm sunlight catches west-facing ridges and the sail. The camera menu and sailing control sit below the stage, where they leave the coastline open. Portrait staging pulls the atlas back and brings the follow camera closer. The scene starts still and sailing is user-initiated. Reduced motion changes camera views immediately. The chart is available as text and the existing chronology continues on a pale ledger.
+
+## Phase 06 · Six landfalls
+
+A local Log Pose tracks the six checkpoint choices above the full-width water. Completed stops use checkmarks and gold numerals and the current stop adds a rule and surface highlight. The global chapter navigator remains separate. The atlas projects names from the actual terrain. The voyage adds a small destination and leg progress line at sea and a large island name on arrival.
+
+On desktop the parchment sits low to the left and the camera frames Going Merry and the shoreline to the right. The mobile record follows the scene in document flow on the same dark surround. Shore marks reference the landing points at a deliberately small scale. The last arrival warms the directional light and holds the final panel with replay, checkpoint records and the onward chapter link.

@@ -101,3 +101,22 @@ Going Merry remains the ship in the 3D experience. For Phase 05E extend existing
 The demo covers 1,149 world units between the Dawn and East Blue approaches, through Reverse Mountain and toward Engineering Kingdom. The route audit samples in two-unit intervals using the 19.84-unit radial envelope around the center of Going Merry. The shallowest sampled seabed is 6.00 units below sea level. The radial envelope includes the largest configured land margin of 10 units.
 
 Local production Chromium 159 validation used an Intel Core i5-9300H and Intel UHD 630 over ANGLE D3D11. A desktop atlas pass at 1440 × 1040 measured a 17 ms mean and 18 ms p95 frame interval, at DPR 1.00, 32 draw calls and about 292,000 triangles. A 390 px-wide mobile-emulated follow pass measured a 17 ms mean and 18 ms p95, at DPR 1.05, 13 draw calls and about 203,000 triangles. Both used the same desktop GPU. The model response transferred 9.28 MB over the local server in about 1.05–1.19 s across desktop, tablet and mobile browser profiles. Software-rendered Chromium is functional and substantially slower. These measurements depend on viewpoint, display, driver and hardware. Physical phones and Safari were outside this local validation.
+
+## Phase 06 · Life voyage
+
+`data/checkpoints.ts` maps public records and typed evidence into serialized panel content. Geographical anchors, docks, arrival camera positions and inbound waypoints live in `data/voyage-ports.ts`. The inbound Catmull–Rom tangent supplies approach heading. Five arc-length legs join the six exact stops. The unchanged terrain height field is surveyed at two-unit intervals, using a 19.84-unit envelope that includes the ship and the 10-unit clearance margin. Dawn Island starts docked and Reverse Mountain stops at the southern approach. The final leg crosses the central passage.
+
+JourneyWorld owns one voyage controller and subscribes only to state boundaries. The controller's clock advances from Fiber frames while the stage is visible and the tab active. Transit uses approximately 1.6-second acceleration and deceleration. The same clock advances a paused GSAP timeline through a 0.72-second title, a 0.55-second panel entrance, five seconds with a fully visible panel, and a 0.65-second exit on intermediate stops. Pause, panel hover or focus, expanded content, and visibility suspend reading as appropriate. The final panel stays open. Direct selection replaces the current leg with a manual berth and holds there until the visitor continues. Reduced motion uses immediate, manual berth and camera changes.
+
+Fiber remains the sole camera and ship transform owner. Approach blends the follow target into port-specific framing, then holds the dock coordinates while the ocean continues to drive vertical and angular buoyancy. Geographical name overlays project real scene anchors, prioritize the destination, and filter offscreen, occluded and overlapping labels. The current landfall remains identified by the title and panel in close views. The existing world overview, aerial, follow, passage and shore views remain available. The poster, regional chart, all six checkpoint records and existing ledger are available as server HTML with WebGL or JavaScript disabled.
+
+| Checkpoint | Dock X/Z | Water approach |
+|---|---:|---|
+| Dawn Island | −270 / −32 | Southeast beach anchorage |
+| East Blue | −225 / 27 | East Blue’s northeastern approach |
+| Reverse Mountain | −15 / 230 | Southern apron outside the central passage |
+| Engineering Kingdom | 325 / 32 | South-facing harbour approach |
+| Alliance Archipelago | 330 / 67 | Northern entrance to the harbour islands |
+| The New World | 202 / −305 | Southern approach to the snowy island |
+
+The shallowest sampled seabed across the five legs was 5.85 units below sea level. Local hardware Chromium recorded all six zero-speed landfalls with changing heave, five seconds of fully visible reading at each landfall and a stable final state. In the Intel UHD 630 capture, sampled desktop intervals were 17 ms mean and 18–19 ms p95 at DPR 1 with 16–33 draw calls. Mobile framing was checked with Chromium emulation.

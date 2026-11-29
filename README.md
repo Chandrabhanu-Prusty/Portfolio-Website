@@ -1,6 +1,6 @@
 # Chandrabhanu Prusty — The Grand Line
 
-Next.js App Router portfolio with the Romance Dawn homepage, Captain’s Cabin and a real-time 3D prototype in The Grand Line chapter.
+Next.js App Router portfolio with the Romance Dawn homepage, Captain’s Cabin and a six-checkpoint 3D voyage in The Grand Line chapter.
 
 ## Setup
 Use npm with the lockfile. Node >=20.9 is required by Next; use a maintained Node LTS. Run `npm ci`, then `npm run dev` and open http://localhost:3000. For production run `npm run build`, then `npm start`.
@@ -33,8 +33,8 @@ Open / for ten voyage chapters, /recruiter for the professional summary, and /pr
 ## Phase 02 preview
 Visit / in a fresh tab session, use Skip Intro or Escape, then Replay Intro in the transmission strip. Chapter fragments and reduced motion bypass autoplay. The cinematic review tests capture two screenshots and a WebM for each browser profile. Configure approved media in data/transmission.ts following ASSETS.md.
 
-## Phase 05B–05D preview
+## Phase 06 preview
 
-Open `/#journey` and scroll until the world is visible. Use the Camera menu to inspect the overview, three-quarter aerial view, Going Merry, the central passage and Dawn coast. Start the demo with **Play sailing**, then use **Pause sailing** to stop the ship and water. The chart and chronology are available as HTML below the viewport. See ASSETS.md for the model credit and the status of its source terms.
+Open `/#journey` and choose **Start voyage** to follow Going Merry through six landfalls. The local Log Pose opens any checkpoint directly. Use **Pause voyage** to read at your pace or the Camera menu to inspect the atlas. The regional chart, checkpoint records and original chronology are available as HTML below the scene.
 
-Going Merry stays throughout the 3D journey. The painted Thousand Sunny homepage is a separate chapter. Phase 05E decoration awaits approval of the geography.
+Going Merry stays throughout the 3D journey. The painted Thousand Sunny homepage is a separate chapter. See ASSETS.md for the ship credit and source terms.

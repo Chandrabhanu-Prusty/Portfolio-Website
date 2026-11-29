@@ -1,7 +1,7 @@
 "use client";
 
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type RefObject } from "react";
 import {
   BackSide, BufferAttribute, BufferGeometry, Color, DoubleSide, DynamicDrawUsage, Euler, Group, Material,
   MathUtils, Mesh, MeshLambertMaterial, Object3D, PlaneGeometry, ShaderMaterial, Texture, Vector3, Vector4,
@@ -12,23 +12,40 @@ import type { WorldStatus, WorldView } from "@/data/world-views";
 import { clamp, terrain, terrainHeight } from "@/lib/world-terrain";
 import { oceanFragment, oceanVertex, skyFragment, skyVertex, wakeFragment, wakeVertex, waveHeight } from "@/shaders/journey-ocean";
 import { atlasBounds, createIsland, createSeabed } from "./journey-terrain";
-import { auditRoute, routeLength, sailingRoute } from "./sailing-route";
+import { voyageLegs, voyageRouteAudits } from "./sailing-route";
+import { voyagePorts } from "@/data/voyage-ports";
+import { atPort, moving, type Voyage, type VoyagePhase } from "@/lib/voyage-controller";
 
 type SceneProps = {
   active: boolean;
   compact: boolean;
   reduced: boolean;
-  playing: boolean;
+  enabled: boolean;
   view: WorldView;
-  voyage: number;
+  controller: Voyage;
+  phase: VoyagePhase;
+  revision: number;
+  labelHost: RefObject<HTMLDivElement | null>;
   report: (status: WorldStatus) => void;
-  onArrival: () => void;
 };
 
 const sun = new Vector3(-.57, .69, -.44).normalize();
+const worldUp = new Vector3(0, 1, 0);
+const halfFovTangent = Math.tan(MathUtils.degToRad(43 / 2));
 const horizon = new Color("#a9ccd6");
 const clay = new Color("#fff1cb");
-const routeAudit = auditRoute();
+const safeVoyage = voyageRouteAudits().every(audit => audit.navigable);
+const anchors = voyagePorts.map(port => new Vector3(...port.label));
+const atlasLanes = [0, -32, 32, -64, 64, -96] as const;
+const harbourMarks = voyagePorts.flatMap(port => {
+  for (let step = 10; step <= 18; step++) {
+    const x = MathUtils.lerp(port.dock[0], port.shore[0], step / 10);
+    const z = MathUtils.lerp(port.dock[1], port.shore[1], step / 10);
+    const y = terrainHeight(x, z);
+    if (y >= .7) return [{ id: port.id, x, y, z }];
+  }
+  return [];
+});
 const targets = Object.fromEntries(chartRegions.map(({ id, target }) => [id, target]));
 
 function releaseModel(root: Object3D) {
@@ -153,8 +170,11 @@ function buildWorld(compact: boolean) {
     points.setZ(index, expand(points.getZ(index) + 110, 750) - 110);
   }
   const wake = createWake();
+  const beaconStone = new MeshLambertMaterial({ color: "#e0cba2" });
+  const beaconRoof = new MeshLambertMaterial({ color: "#a64f36" });
+  const beaconLight = new MeshLambertMaterial({ color: "#f4b655", emissive: "#893f18" });
   return {
-    islands, material, plane, wake,
+    islands, material, plane, wake, beaconStone, beaconRoof, beaconLight,
     ocean: {
       time: { value: 0 },
       seabed: { value: bed },
@@ -178,14 +198,57 @@ function buildWorld(compact: boolean) {
       for (const { geometry } of islands) geometry.dispose();
       bed.dispose();
       material.dispose();
+      beaconStone.dispose();
+      beaconRoof.dispose();
+      beaconLight.dispose();
       plane.dispose();
       wake.dispose();
     },
   };
 }
 
+function placeLabels(host: HTMLDivElement, camera: import("three").Camera, width: number, height: number, index: number, inspect: boolean, hudActive: boolean, point: Vector3) {
+  const occupied: { x: number; y: number; width: number }[] = [];
+  for (let j = -1; j < anchors.length; j++) {
+    if (j === index) continue;
+    const i = j < 0 ? index : j;
+    const anchor = anchors[i];
+    const node = host.children[i] as HTMLElement;
+    point.copy(anchor).project(camera);
+    const anchorX = (point.x * .5 + .5) * width;
+    const anchorY = (.5 - point.y * .5) * height;
+    const scale = inspect ? 1 : clamp(1.12 - camera.position.distanceTo(anchor) / 1500, .75, 1.05);
+    const labelWidth = (voyagePorts[i].name.length * (width < 600 ? 6.8 : 8) + 26) * scale;
+    const x = inspect ? clamp(anchorX, labelWidth / 2 + 5, width - labelWidth / 2 - 5) : anchorX;
+    let visible = point.z < 1 && point.z > -1 && anchorX > 0 && anchorX < width
+      && x >= labelWidth / 2 + 5 && x <= width - labelWidth / 2 - 5;
+    if (visible && hudActive && width >= 768 && x - labelWidth / 2 < Math.min(width * .43, 560)) {
+      visible = false;
+    }
+    if (visible && !inspect) {
+      for (let sample = 1; sample < 10 && visible; sample++) {
+        point.lerpVectors(camera.position, anchor, sample / 10);
+        visible = point.y > terrainHeight(point.x, point.z) + 1;
+      }
+    }
+    const lane = visible && (inspect ? atlasLanes : [0]).find(offset => {
+      const y = anchorY + offset;
+      return y > 27 && y < height - 36
+        && !occupied.some(other => Math.abs(other.y - y) < 31 && Math.abs(other.x - x) < (other.width + labelWidth) / 2 + 4);
+    });
+    node.hidden = lane === false || lane === undefined;
+    if (lane !== false && lane !== undefined) {
+      const y = anchorY + lane;
+      occupied.push({ x, y, width: labelWidth });
+      node.toggleAttribute("data-stem-up", lane > 0);
+      node.style.setProperty("--stem-length", `${Math.ceil(Math.abs(lane) + 8)}px`);
+      node.style.transform = `translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0) translate(-50%,-100%) scale(${scale.toFixed(2)})`;
+    }
+  }
+}
+
 function WorldSurface(props: SceneProps) {
-  const { compact, active, playing, reduced, view, voyage, report, onArrival } = props;
+  const { compact, active, enabled, reduced, view, controller, phase, revision, labelHost, report } = props;
   const world = useMemo(() => buildWorld(compact), [compact]);
   const water = useRef<ShaderMaterial>(null);
   const activeLastFrame = useRef(false);
@@ -193,10 +256,11 @@ function WorldSurface(props: SceneProps) {
   const renderer = useThree(state => state.gl);
   const invalidate = useThree(state => state.invalidate);
   const motion = useRef({
-    time: 0, progress: 0, speed: 0, heading: 0, voyage: 0, docked: 0, lastWake: -1, wake: [] as WakePoint[],
+    time: 0, heading: 0, revision: -1, lastWake: -1, wake: [] as WakePoint[],
     initialized: false, location: new Vector3(), tangent: new Vector3(), target: new Vector3(),
     eye: new Vector3(), focus: new Vector3(), tilt: new Euler(),
-    frames: 0, samples: [] as number[], sampleTime: 0, reportTime: 0, wasPlaying: false,
+    forward: new Vector3(), right: new Vector3(), up: new Vector3(), berthFromEye: new Vector3(),
+    frames: 0, samples: [] as number[], sampleTime: 0, labelAge: 1, labelWidth: 0, labelHeight: 0, labelView: "", labelIndex: -1, projected: new Vector3(), ticking: false,
   });
 
   useEffect(() => () => world.dispose(), [world]);
@@ -212,40 +276,47 @@ function WorldSurface(props: SceneProps) {
 
   useEffect(() => {
     if (active) invalidate();
-  }, [active, invalidate, playing, reduced, view, voyage, world]);
+  }, [active, invalidate, controller, enabled, phase, reduced, revision, view, world]);
 
   useEffect(() => () => { activeLastFrame.current = false; }, [active]);
 
   useFrame(({ camera, size, setDpr, viewport }, delta) => {
     if (!active || !root.current || !water.current) return;
     const state = motion.current;
-    const dt = Math.min(delta, .18);
-    const sailDelta = state.wasPlaying && activeLastFrame.current ? dt : 0;
+    const dt = Math.min(delta, .1);
+    const advance = activeLastFrame.current ? dt : 0;
+    const previous = controller.snapshot();
+    const clock = enabled && !reduced && !previous.paused && previous.phase !== "idle" && previous.phase !== "completed";
+    const elapsed = activeLastFrame.current && state.ticking && clock ? delta : 0;
+    state.ticking = clock;
     activeLastFrame.current = true;
-    state.wasPlaying = playing;
-    if (state.voyage !== voyage) {
-      state.voyage = voyage;
-      state.progress = state.speed = state.docked = 0;
+    const currentLeg = voyageLegs[previous.index - 1];
+    if (enabled && safeVoyage && !reduced) controller.tick(elapsed, currentLeg?.duration ?? 0);
+    const current = controller.snapshot();
+    const inTransit = moving(current.phase);
+    const port = voyagePorts[current.index];
+    const leg = voyageLegs[current.index - 1];
+    const ambient = enabled && !reduced && (atPort(current.phase) || (inTransit && !current.paused));
+    if (ambient) state.time += advance;
+    const jumped = state.revision !== current.revision;
+    if (jumped) {
+      state.revision = current.revision;
       state.wake.length = 0;
       state.lastWake = state.time - 1;
-      state.initialized = false;
     }
-    if (playing && routeAudit.navigable) {
-      const remaining = Math.max(0, routeLength - state.progress);
-      state.speed = MathUtils.damp(state.speed, Math.min(32, Math.sqrt(remaining * 10)), 3.2, sailDelta);
-      state.progress = remaining <= .12 ? routeLength : Math.min(routeLength, state.progress + state.speed * sailDelta);
-      state.time += sailDelta;
-      if (state.progress === routeLength) {
-        state.docked += sailDelta;
-        if (state.docked >= 4.5) onArrival();
-      }
+    const progress = controller.progress;
+    if (inTransit && leg) {
+      leg.path.getPointAt(progress, state.location);
+      leg.path.getTangentAt(progress, state.tangent);
+    } else {
+      state.location.set(port.dock[0], 0, port.dock[1]);
+      if (leg) leg.path.getTangentAt(1, state.tangent);
+      else state.tangent.set(.4, 0, .9);
     }
-    const t = state.progress / routeLength;
-    sailingRoute.getPointAt(t, state.location);
-    sailingRoute.getTangentAt(t, state.tangent);
+    const speed = controller.speedFraction * (leg ? leg.length / Math.max(1, leg.duration - 1.6) : 0);
     const yaw = Math.atan2(state.tangent.x, state.tangent.z);
     const turn = Math.atan2(Math.sin(yaw - state.heading), Math.cos(yaw - state.heading));
-    if (!state.initialized || reduced) state.heading = yaw;
+    if (!state.initialized || reduced || jumped) state.heading = yaw;
     else state.heading += turn * (1 - Math.exp(-4.8 * dt));
 
     const { x, z } = state.location;
@@ -254,21 +325,21 @@ function WorldSurface(props: SceneProps) {
     const bow = waveHeight(x + hx * 6, z + hz * 6, state.time);
     const stern = waveHeight(x - hx * 6, z - hz * 6, state.time);
     const starboard = waveHeight(x + hz * 3.4, z - hx * 3.4, state.time);
-    const port = waveHeight(x - hz * 3.4, z + hx * 3.4, state.time);
+    const portWave = waveHeight(x - hz * 3.4, z + hx * 3.4, state.time);
     root.current.position.copy(state.location);
-    state.tilt.set(Math.atan2(stern - bow, 12), state.heading, Math.atan2(starboard - port, 6.8), "YXZ");
+    state.tilt.set(Math.atan2(stern - bow, 12), state.heading, Math.atan2(starboard - portWave, 6.8), "YXZ");
     root.current.rotation.copy(state.tilt);
     water.current.uniforms.time.value = state.time;
 
-    if (playing && state.speed > 1 && state.time - state.lastWake > .12) {
+    if (inTransit && !current.paused && speed > 1 && state.time - state.lastWake > .12) {
       const wakeX = x - hx * 7, wakeZ = z - hz * 7;
       if (state.wake.length === wakeRows) state.wake.shift();
-      state.wake.push({ x: wakeX, z: wakeZ, hx, hz, time: state.time, speed: state.speed });
+      state.wake.push({ x: wakeX, z: wakeZ, hx, hz, time: state.time, speed });
       state.lastWake = state.time;
     }
     drawWake(world.wake, state.wake, state.time);
 
-    const portrait = size.width / size.height < 1.05;
+    const portrait = size.width < 560 || size.width / size.height < 1.05;
     const eye = state.eye, focus = state.focus;
     switch (view) {
       case "aerial":
@@ -276,10 +347,36 @@ function WorldSurface(props: SceneProps) {
         focus.set(0, 4, -110);
         break;
       case "follow": {
-        const side = portrait ? 35 : 31, ahead = portrait ? 13 : 20;
-        eye.set(x + hx * ahead + hz * side, portrait ? 12.5 : 13, z + hz * ahead - hx * side);
+        const side = portrait ? 34 : 36, ahead = -31;
+        eye.set(x + hx * ahead + hz * side, portrait ? 23 : 20, z + hz * ahead - hx * side);
+        focus.set(x + hx * 10, 7, z + hz * 10);
+        if (atPort(current.phase) || current.phase === "approaching") {
+          const arrival = atPort(current.phase) ? 1 : MathUtils.smoothstep(progress, .86, 1);
+          const [px, py, pz] = port.eye;
+          const [fx, fy, fz] = port.focus;
+          const factor = portrait ? 1.18 : 1.07;
+          eye.set(MathUtils.lerp(eye.x, fx + (px - fx) * factor, arrival),
+            MathUtils.lerp(eye.y, py * factor, arrival), MathUtils.lerp(eye.z, fz + (pz - fz) * factor, arrival));
+          const bearing = Math.atan2(fz - pz, fx - px);
+          const sideSpace = portrait ? 0 : 37;
+          focus.set(MathUtils.lerp(focus.x, fx + Math.sin(bearing) * sideSpace, arrival),
+            MathUtils.lerp(focus.y, fy, arrival), MathUtils.lerp(focus.z, fz - Math.cos(bearing) * sideSpace, arrival));
+        }
         eye.y = Math.max(eye.y, terrainHeight(eye.x, eye.z) + 6);
-        focus.set(x + hx * 2, portrait ? 5.5 : 5, z + hz * 2);
+        if (atPort(current.phase)) {
+          // Keep the hull clear of the lower crop and leave the log its left-hand space.
+          const { forward, right, up, berthFromEye } = state;
+          forward.subVectors(focus, eye).normalize();
+          right.crossVectors(forward, worldUp).normalize();
+          up.crossVectors(right, forward);
+          berthFromEye.set(x, 5, z).sub(eye);
+          const vertical = Math.max(1, berthFromEye.dot(forward)) * halfFovTangent;
+          const horizontal = vertical * size.width / size.height;
+          const sx = berthFromEye.dot(right) / horizontal;
+          const sy = berthFromEye.dot(up) / vertical;
+          focus.addScaledVector(right, (sx - clamp(sx, portrait ? -.55 : .14, .64)) * horizontal);
+          focus.addScaledVector(up, (sy - clamp(sy, -.45, .36)) * vertical);
+        }
         break;
       }
       case "passage":
@@ -300,7 +397,7 @@ function WorldSurface(props: SceneProps) {
       state.target.copy(focus);
       state.initialized = true;
     } else {
-      const blend = 1 - Math.exp(-(view === "follow" && playing ? 5.4 : 3.7) * dt);
+      const blend = 1 - Math.exp(-(view === "follow" && inTransit ? 4.5 : 3.3) * dt);
       camera.position.lerp(eye, blend);
       camera.position.y = Math.max(camera.position.y, terrainHeight(camera.position.x, camera.position.z) + 5);
       state.target.lerp(focus, blend);
@@ -312,16 +409,33 @@ function WorldSurface(props: SceneProps) {
       state.target.copy(focus);
       camera.lookAt(focus);
     }
-    if (playing || settling) invalidate();
+    camera.updateMatrixWorld();
+    const labels = labelHost.current;
+    state.labelAge += advance;
+    if (labels && (state.labelAge >= .075 || jumped || state.labelWidth !== size.width
+      || state.labelHeight !== size.height || state.labelView !== view || state.labelIndex !== current.index)) {
+      placeLabels(labels, camera, size.width, size.height, current.index, view === "overview" || view === "aerial", atPort(current.phase), state.projected);
+      state.labelAge = 0;
+      state.labelWidth = size.width;
+      state.labelHeight = size.height;
+      state.labelView = view;
+      state.labelIndex = current.index;
+    }
+    if (ambient || settling || (!current.paused && inTransit && enabled && !reduced)) invalidate();
 
     const host = renderer.domElement;
     state.frames++;
     host.setAttribute("data-frames", String(state.frames));
-    host.setAttribute("data-progress", state.progress.toFixed(2));
-    host.setAttribute("data-route", routeAudit.navigable ? "clear" : "blocked");
+    host.setAttribute("data-progress", (leg ? progress * leg.length : 0).toFixed(2));
+    host.setAttribute("data-position", `${x.toFixed(2)},${z.toFixed(2)}`);
+    host.setAttribute("data-heave", state.location.y.toFixed(3));
+    host.setAttribute("data-speed", speed.toFixed(2));
+    host.setAttribute("data-elapsed", controller.elapsed().toFixed(3));
+    host.setAttribute("data-route", safeVoyage ? "clear" : "blocked");
+    labels?.parentElement?.style.setProperty("--leg-progress", `${(progress * 100).toFixed(1)}%`);
     host.setAttribute("data-view", view);
     host.setAttribute("data-settled", String(!settling || reduced));
-    if (playing && sailDelta > 0 && state.frames > 2) {
+    if (ambient && advance > 0 && state.frames > 2) {
       state.samples.push(delta * 1000);
       state.sampleTime += delta;
       if (state.sampleTime >= 2) {
@@ -346,7 +460,7 @@ function WorldSurface(props: SceneProps) {
   return <>
     <fogExp2 attach="fog" args={[horizon, .00039]} />
     <hemisphereLight args={["#ffefd9", "#55737a", 1.68]} />
-    <directionalLight position={sun} color={clay} intensity={1.88} />
+    <directionalLight position={sun} color={clay} intensity={phase === "completed" || (atPort(phase) && controller.snapshot().index === voyagePorts.length - 1) ? 2.35 : 1.88} />
     <mesh renderOrder={2}>
       <sphereGeometry args={[4400, 24, 12]} />
       <shaderMaterial side={BackSide} depthWrite={false} uniforms={world.sky} vertexShader={skyVertex} fragmentShader={skyFragment} />
@@ -361,6 +475,12 @@ function WorldSurface(props: SceneProps) {
     <mesh geometry={world.wake} frustumCulled={false} renderOrder={4}>
       <shaderMaterial transparent side={DoubleSide} depthWrite={false} vertexShader={wakeVertex} fragmentShader={wakeFragment} />
     </mesh>
+    {harbourMarks.map((mark, index) => <group key={mark.id} position={[mark.x, mark.y, mark.z]}>
+      <mesh position-y={2} material={world.beaconStone}><cylinderGeometry args={[1.05, 1.45, 4, 7]} /></mesh>
+      <mesh position-y={4.2} material={index === 0 ? world.beaconLight : world.beaconRoof}>
+        <coneGeometry args={[1.25, 1.4, 7]} />
+      </mesh>
+    </group>)}
     <group ref={root}><GoingMerry report={report} /></group>
   </>;
 }
