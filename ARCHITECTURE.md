@@ -120,3 +120,13 @@ Fiber remains the sole camera and ship transform owner. Approach blends the foll
 | The New World | 202 / −305 | Southern approach to the snowy island |
 
 The shallowest sampled seabed across the five legs was 5.85 units below sea level. Local hardware Chromium recorded all six zero-speed landfalls with changing heave, five seconds of fully visible reading at each landfall and a stable final state. In the Intel UHD 630 capture, sampled desktop intervals were 17 ms mean and 18–19 ms p95 at DPR 1 with 16–33 draw calls. Mobile framing was checked with Chromium emulation.
+
+## Phase 08B–08E · Arsenal boundary
+
+`data/skills.ts` is the single repository-evidence source. `data/devil-fruits.ts` joins those records to typed creative mappings, placement, source/optimized artwork and IDLE/HOVER/ACTIVATING/ACTIVE/RETURNING states. The catalog's recruiter ledger derives from the same evidence rather than handwritten examples. DevOps evidence is a standalone repository reference; it creates no fictional project milestone or character mapping.
+
+`DevilFruitArsenal` is a prerendered client boundary confined to Skills. All seven technical entries exist in server HTML behind a native details index. Haki includes a no-script evidence alternative. `ElementalInk` owns bounded SVG geometry. A scoped useGSAP lifecycle handles entrances, restrained idle transforms and cancellable per-artifact timelines. Event-created timelines enter the GSAP context; replacement kills the previous timeline and cleanup reverts the context, observers and listeners. No React updates occur per frame. Motion owns only the dossier-copy opacity; GSAP owns fruit transforms and awakening ink; CSS owns separate Haki overlay effects and finite vector gestures.
+
+An IntersectionObserver on the collection, document visibility, reduced-motion subscription and the visitor's pause preference suspend its clocks. Haki has its own visibility observer and pauses independently. The existing JourneyWorld observer already disables offscreen Fiber rendering; it and the six-checkpoint controller were not changed. Native fragment navigation and scrolling remain available. No dependency, npm script, canvas or WebGL renderer was added.
+
+Playwright accepts optional `PLAYWRIGHT_CHANNEL=chrome` for an installed browser. Recording still needs the Playwright FFmpeg helper; the local run uses an ignored `.browser-cache` through `PLAYWRIGHT_BROWSERS_PATH`.

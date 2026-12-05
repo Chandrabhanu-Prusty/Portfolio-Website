@@ -54,3 +54,6 @@ next-env.d.ts
 
 # Oversized raw source model (>100 MB GitHub limit; runtime uses going-merry-preview.glb)
 /public/models/ships/going-merry.glb
+
+# Local Playwright recording helper
+/.browser-cache/

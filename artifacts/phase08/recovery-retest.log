@@ -1,0 +1,27 @@
+
+> the-grand-line@0.1.0 test:browser
+> playwright test --grep a lost context offers --project=mobile --repeat-each=2 --workers=1 --output=artifacts/phase08/recovery-retest --reporter=list
+
+[WebServer] (node:5156) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] ⚠ Warning: Next.js ignored pnpm-workspace.yaml in C:\Users\Chandrabhanu because it is outside the current Git repository (C:\Users\Chandrabhanu\Desktop\Projects\Portfolio Website\the-grand-line).
+[WebServer]  To use this directory, set `outputFileTracingRoot` in your Next.js config.
+[WebServer] 
+
+Running 2 tests using 1 worker
+
+(node:15164) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:12424) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:12424) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+  ok 1 [mobile] › tests\journey-world.spec.ts:131:1 › a lost context offers a fresh view and releases the interrupted canvas (13.4s)
+(node:6616) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:6616) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+  ok 2 [mobile] › tests\journey-world.spec.ts:131:1 › a lost context offers a fresh view and releases the interrupted canvas (13.4s)
+
+  2 passed (40.6s)

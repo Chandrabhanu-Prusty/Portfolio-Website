@@ -1,0 +1,170 @@
+
+> the-grand-line@0.1.0 test:browser
+> playwright test --workers=2 --reporter=list
+
+[WebServer] (node:12396) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] ⚠ Warning: Next.js ignored pnpm-workspace.yaml in C:\Users\Chandrabhanu because it is outside the current Git repository (C:\Users\Chandrabhanu\Desktop\Projects\Portfolio Website\the-grand-line).
+[WebServer]  To use this directory, set `outputFileTracingRoot` in your Next.js config.
+[WebServer] 
+
+Running 74 tests using 2 workers
+
+(node:332) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:16220) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:25620) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 [desktop] › tests\arsenal.spec.ts:36:1 › motion pauses offscreen, when hidden and on request; reduced motion retains immediate dossiers (5.3s)
+  ok  3 [desktop] › tests\arsenal.spec.ts:47:1 › vault fills the viewport and remains readable at five sizes and enlarged text (10.0s)
+  ok  4 [desktop] › tests\arsenal.spec.ts:63:1 › skills and evidence remain in server HTML with JavaScript disabled (3.0s)
+  ok  1 [desktop] › tests\arsenal.spec.ts:4:1 › seven artifacts map to evidence and support persistent activation, keyboard, touch and rapid switching (19.5s)
+ARSENAL_PERFORMANCE {"viewport":[1440,900],"sampleFrames":120,"meanFrameIntervalMs":16.796666666666667,"p95FrameIntervalMs":16.800000000000182,"oceanActive":"false","canvasesInSkills":0,"resources":[{"path":"/haki/treasure-vault.webp","transferBytes":416432,"durationMs":336.19999998807907},{"path":"/devil-fruits/gomu-gomu.webp","transferBytes":43072,"durationMs":233.29999999701977},{"path":"/devil-fruits/mera-mera.webp","transferBytes":49220,"durationMs":277.5},{"path":"/devil-fruits/goro-goro.webp","transferBytes":57214,"durationMs":279},{"path":"/devil-fruits/pika-pika.webp","transferBytes":51522,"durationMs":312},{"path":"/devil-fruits/ope-ope.webp","transferBytes":42010,"durationMs":318.79999999701977},{"path":"/devil-fruits/yami-yami.webp","transferBytes":30270,"durationMs":331},{"path":"/devil-fruits/hie-hie.webp","transferBytes":54690,"durationMs":319.79999999701977},{"path":"/haki/observation-haki.webp","transferBytes":96532,"durationMs":234.70000000298023},{"path":"/haki/armament-haki.webp","transferBytes":96104,"durationMs":248.69999998807907},{"path":"/haki/conquerors-haki.webp","transferBytes":130388,"durationMs":307.19999998807907}]}
+  ok  6 [desktop] › tests\arsenal.spec.ts:73:1 › measure local animation scheduling and asset transfer in the Skills chapter (5.9s)
+  ok  7 [desktop] › tests\crew.spec.ts:4:1 › the deck retains all ten individual silhouettes across review sizes (10.8s)
+  ok  5 [desktop] › tests\arsenal.spec.ts:67:1 › record a short collection and encyclopedia interaction (18.7s)
+  ok  9 [desktop] › tests\foundation.spec.ts:9:1 › content joins and journey publication rules (219ms)
+  ok  8 [desktop] › tests\crew.spec.ts:45:1 › a failed ocean layer selects the complete ship painting (1.9s)
+  ok 11 [desktop] › tests\foundation.spec.ts:33:1 › content survives disabled JavaScript (1.7s)
+  ok 10 [desktop] › tests\foundation.spec.ts:21:1 › foundation is readable, responsive and error-free (5.6s)
+  ok 12 [desktop] › tests\voyage.spec.ts:2:1 › chapter navigation, project notes and archive filters (6.9s)
+(node:3020) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 13 [desktop] › tests\awakening.spec.ts:64:1 › short hover, delayed download and interrupted switches cancel cleanly (8.4s)
+(node:23404) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 14 [desktop] › tests\awakening.spec.ts:88:1 › keyboard, reduced motion, and unavailable art (2.3s)
+  ok 16 [desktop] › tests\awakening.spec.ts:107:1 › transparent gaps pass through, and replay releases the active artwork (4.5s)
+  ok 17 [desktop] › tests\captain.spec.ts:9:1 › the cabin integrates its artwork, portrait and book controls (15.4s)
+  ok 18 [desktop] › tests\captain.spec.ts:84:1 › the dossier opens the actual PDF and offers the same file for download (5.7s)
+  ok 19 [desktop] › tests\captain.spec.ts:114:1 › a missing résumé resolves to the dossier fallback (5ms)
+  ok 20 [desktop] › tests\captain.spec.ts:119:1 › the complete logbook and artwork fallback remain accessible without JavaScript (1.3s)
+  ok 15 [desktop] › tests\awakening.spec.ts:23:1 › all ten silhouettes awaken through pointer or touch (35.9s)
+  ok 22 [desktop] › tests\living-deck.spec.ts:71:1 › static fallbacks retain the scene and its crew controls (2.2s)
+  ok 21 [desktop] › tests\living-deck.spec.ts:5:1 › living deck paints, pauses, and keeps Haki under the cursor (13.3s)
+  ok 23 [desktop] › tests\living-deck.spec.ts:89:1 › environment rests during intro replay and starts after skip (2.9s)
+  ok 24 [desktop] › tests\transmission.spec.ts:4:1 › first transmission, skip, replay, and always-on sound (5.8s)
+  ok 25 [desktop] › tests\transmission.spec.ts:26:1 › direct routes and reduced motion bypass the prologue (4.5s)
+  ok 27 [desktop] › tests\transmission.spec.ts:99:1 › an unavailable clip falls back and keeps Skip working (2.7s)
+(node:8744) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8744) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+  ok 28 [desktop] › tests\journey-world.spec.ts:7:1 › chart clearance covers the Going Merry hull and a margin through Reverse Mountain (334ms)
+  ok 26 [desktop] › tests\transmission.spec.ts:40:2 › cinematic review › video sequence reaches Romance Dawn (16.0s)
+(node:21764) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:21764) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+  ok 29 [desktop] › tests\journey-world.spec.ts:18:1 › loads the ship on demand and pauses sailing when the canvas leaves the viewport (39.3s)
+  ok 31 [desktop] › tests\journey-world.spec.ts:98:1 › without WebGL the region descriptions and HTML journey remain available (7.4s)
+  ok 30 [desktop] › tests\journey-world.spec.ts:78:1 › reduced motion keeps the initial scene still and manual camera changes immediate (39.5s)
+  ok 32 [desktop] › tests\journey-world.spec.ts:119:1 › a missing ship leaves the world and timeline available (9.2s)
+(node:2812) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2812) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+  ok 34 [desktop] › tests\life-voyage.spec.ts:9:1 › all six checkpoints have the requested order, exact docks and surveyed approaches (558ms)
+  ok 35 [desktop] › tests\life-voyage.spec.ts:22:1 › the single clock pauses reading and ends the voyage after six arrivals (90ms)
+  ok 33 [desktop] › tests\journey-world.spec.ts:131:1 › a lost context offers a fresh view and releases the interrupted canvas (15.4s)
+(node:24916) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:24916) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+  ok 36 [desktop] › tests\life-voyage.spec.ts:70:1 › manual log navigation, pause, expanded reading and completion survive input and resize (46.2s)
+  ok 37 [desktop] › tests\life-voyage.spec.ts:121:1 › reduced motion changes ports directly and keeps the current checkpoint still (38.4s)
+(node:7360) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4632) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 39 [mobile] › tests\arsenal.spec.ts:36:1 › motion pauses offscreen, when hidden and on request; reduced motion retains immediate dossiers (6.2s)
+  -  40 [mobile] › tests\arsenal.spec.ts:47:1 › vault fills the viewport and remains readable at five sizes and enlarged text
+  ok 41 [mobile] › tests\arsenal.spec.ts:63:1 › skills and evidence remain in server HTML with JavaScript disabled (2.8s)
+  -  42 [mobile] › tests\arsenal.spec.ts:67:1 › record a short collection and encyclopedia interaction
+  -  43 [mobile] › tests\arsenal.spec.ts:73:1 › measure local animation scheduling and asset transfer in the Skills chapter
+  ok 44 [mobile] › tests\crew.spec.ts:4:1 › the deck retains all ten individual silhouettes across review sizes (4.0s)
+  ok 45 [mobile] › tests\crew.spec.ts:45:1 › a failed ocean layer selects the complete ship painting (2.3s)
+  ok 46 [mobile] › tests\foundation.spec.ts:9:1 › content joins and journey publication rules (75ms)
+  ok 38 [mobile] › tests\arsenal.spec.ts:4:1 › seven artifacts map to evidence and support persistent activation, keyboard, touch and rapid switching (35.7s)
+  ok 48 [mobile] › tests\foundation.spec.ts:33:1 › content survives disabled JavaScript (1.6s)
+  ok 47 [mobile] › tests\foundation.spec.ts:21:1 › foundation is readable, responsive and error-free (13.5s)
+  ok 49 [mobile] › tests\voyage.spec.ts:2:1 › chapter navigation, project notes and archive filters (5.6s)
+(node:9900) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:16340) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 51 [mobile] › tests\awakening.spec.ts:64:1 › short hover, delayed download and interrupted switches cancel cleanly (8.3s)
+  ok 52 [mobile] › tests\awakening.spec.ts:88:1 › keyboard, reduced motion, and unavailable art (2.4s)
+  ok 53 [mobile] › tests\awakening.spec.ts:107:1 › transparent gaps pass through, and replay releases the active artwork (6.6s)
+  ok 54 [mobile] › tests\captain.spec.ts:9:1 › the cabin integrates its artwork, portrait and book controls (8.6s)
+  ok 50 [mobile] › tests\awakening.spec.ts:23:1 › all ten silhouettes awaken through pointer or touch (38.1s)
+  ok 56 [mobile] › tests\captain.spec.ts:114:1 › a missing résumé resolves to the dossier fallback (22ms)
+  ok 57 [mobile] › tests\captain.spec.ts:119:1 › the complete logbook and artwork fallback remain accessible without JavaScript (1.5s)
+  ok 55 [mobile] › tests\captain.spec.ts:84:1 › the dossier opens the actual PDF and offers the same file for download (5.7s)
+  ok 59 [mobile] › tests\living-deck.spec.ts:71:1 › static fallbacks retain the scene and its crew controls (2.8s)
+  ok 58 [mobile] › tests\living-deck.spec.ts:5:1 › living deck paints, pauses, and keeps Haki under the cursor (6.2s)
+  ok 60 [mobile] › tests\living-deck.spec.ts:89:1 › environment rests during intro replay and starts after skip (2.8s)
+  ok 61 [mobile] › tests\transmission.spec.ts:4:1 › first transmission, skip, replay, and always-on sound (5.0s)
+  ok 62 [mobile] › tests\transmission.spec.ts:26:1 › direct routes and reduced motion bypass the prologue (5.5s)
+  ok 64 [mobile] › tests\transmission.spec.ts:99:1 › an unavailable clip falls back and keeps Skip working (3.7s)
+  ok 63 [mobile] › tests\transmission.spec.ts:40:2 › cinematic review › video sequence reaches Romance Dawn (17.8s)
+(node:8824) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8824) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+  ok 65 [mobile] › tests\journey-world.spec.ts:7:1 › chart clearance covers the Going Merry hull and a margin through Reverse Mountain (400ms)
+(node:18216) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:18216) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+  ok 66 [mobile] › tests\journey-world.spec.ts:78:1 › reduced motion keeps the initial scene still and manual camera changes immediate (12.5s)
+  ok 68 [mobile] › tests\journey-world.spec.ts:98:1 › without WebGL the region descriptions and HTML journey remain available (6.2s)
+  ok 69 [mobile] › tests\journey-world.spec.ts:119:1 › a missing ship leaves the world and timeline available (8.1s)
+  ok 67 [mobile] › tests\journey-world.spec.ts:18:1 › loads the ship on demand and pauses sailing when the canvas leaves the viewport (32.1s)
+(node:24900) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:24900) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+  ok 71 [mobile] › tests\life-voyage.spec.ts:9:1 › all six checkpoints have the requested order, exact docks and surveyed approaches (458ms)
+  ok 72 [mobile] › tests\life-voyage.spec.ts:22:1 › the single clock pauses reading and ends the voyage after six arrivals (58ms)
+  x  70 [mobile] › tests\journey-world.spec.ts:131:1 › a lost context offers a fresh view and releases the interrupted canvas (26.0s)
+(node:26228) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:26228) [THREE_CJS_DEPRECATED] DeprecationWarning: `require("three")` is deprecated and will be removed.
+Replace `const THREE = require("three")` with `import * as THREE from "three"`.
+  ok 74 [mobile] › tests\life-voyage.spec.ts:121:1 › reduced motion changes ports directly and keeps the current checkpoint still (17.1s)
+  ok 73 [mobile] › tests\life-voyage.spec.ts:70:1 › manual log navigation, pause, expanded reading and completion survive input and resize (33.7s)
+
+
+  1) [mobile] › tests\journey-world.spec.ts:131:1 › a lost context offers a fresh view and releases the interrupted canvas 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator:  locator('.journey-stage').locator('canvas')
+    Expected: "0.00"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveAttribute" locator('.journey-stage').locator('canvas') with timeout 5000ms
+      - waiting for locator('.journey-stage').locator('canvas')
+        14 × locator resolved to <canvas width="347" height="313" data-engine="three.js r187"></canvas>
+           - unexpected value "null"
+
+
+      145 |   await page.getByRole("button", { name: "Reload 3D view" }).click();
+      146 |   await expect(stage).toHaveAttribute("data-status", "ready", { timeout: 35000 });
+    > 147 |   await expect(canvas).toHaveAttribute("data-progress", "0.00");
+          |                        ^
+      148 | });
+      149 |
+        at C:\Users\Chandrabhanu\Desktop\Projects\Portfolio Website\the-grand-line\tests\journey-world.spec.ts:147:24
+
+    Error Context: test-results\journey-world-a-lost-conte-f26ec-ases-the-interrupted-canvas-mobile\error-context.md
+
+  1 failed
+    [mobile] › tests\journey-world.spec.ts:131:1 › a lost context offers a fresh view and releases the interrupted canvas 
+  3 skipped
+  70 passed (8.0m)

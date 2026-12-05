@@ -15,12 +15,14 @@ Each remaining chapter receives a visual storyboard, asset preparation, implemen
 - 05A — World reference images and Going Merry model supplied by owner.
 - 05B–05D — Procedural six-region archipelago, ocean shader and Going Merry sailing prototype. Owner approved Going Merry, the ocean and sailing animation as the voyage foundation.
 - 05E — Environmental decoration. Awaits owner approval of the archipelago.
-- 06 — Six-checkpoint cinematic life voyage. Implemented locally and pending owner visual approval.
-- 07 — Going Merry progression, leadership milestones and future voyage expansion. Planned.
-- 08 — Devil Fruit Arsenal and Haki. Planned.
+- 06 — Six-checkpoint cinematic life voyage. Owner-approved in the Phase 08 brief.
+- 07 — Going Merry progression, leadership milestones and future voyage expansion. Deferred; detailed island decoration remains deferred for later polish.
+- 08B–08E — Devil Fruit Arsenal and Haki. Implemented locally; validation and owner visual approval tracked in artifacts/phase08/REPORT.md. Stop here before Phase 09.
 - 09 — Character-specific project carousel. Planned.
 - 10 — Bounty Board and Poneglyph Archive. Planned.
 - 11 — Contact, Easter eggs and cinematic epilogue. Planned.
 - 12 — Recruiter Mode refinement. Planned.
 - 13 — Cinematic polish, performance and quality assurance. Planned.
 - 14 — Deployment. Planned.
+
+Final Phase 08 validation: lint, typecheck and build passed. Full browser suite: 70 passed, 3 intentional skips, 1 existing mobile WebGL recovery timing failure; that case then passed two serial repeats. All new Arsenal checks passed. Owner visual approval remains pending; see the phase report for actual results and remaining limitations.

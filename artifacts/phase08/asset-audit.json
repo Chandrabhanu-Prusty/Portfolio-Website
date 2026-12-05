@@ -1,0 +1,178 @@
+[
+  {
+    "file": "public/haki/treasure-vault.png",
+    "width": 2752,
+    "height": 1536,
+    "sourceBytes": 8502192,
+    "hasAlpha": true,
+    "fullyTransparentPixels": 0,
+    "boundsAlphaAbove16": {
+      "left": 0,
+      "top": 0,
+      "right": 2751,
+      "bottom": 1535
+    },
+    "output": "public/haki/treasure-vault.webp",
+    "outputBytes": 416132
+  },
+  {
+    "file": "public/devil-fruits/gomu-gomu.png",
+    "width": 2048,
+    "height": 2048,
+    "sourceBytes": 2526630,
+    "hasAlpha": true,
+    "fullyTransparentPixels": 2908886,
+    "boundsAlphaAbove16": {
+      "left": 406,
+      "top": 252,
+      "right": 1641,
+      "bottom": 1774
+    },
+    "output": "public/devil-fruits/gomu-gomu.webp",
+    "outputBytes": 42772
+  },
+  {
+    "file": "public/devil-fruits/goro-goro.png",
+    "width": 2048,
+    "height": 2048,
+    "sourceBytes": 2929229,
+    "hasAlpha": true,
+    "fullyTransparentPixels": 2909992,
+    "boundsAlphaAbove16": {
+      "left": 407,
+      "top": 252,
+      "right": 1641,
+      "bottom": 1774
+    },
+    "output": "public/devil-fruits/goro-goro.webp",
+    "outputBytes": 56914
+  },
+  {
+    "file": "public/devil-fruits/hie-hie.png",
+    "width": 2048,
+    "height": 2048,
+    "sourceBytes": 2919355,
+    "hasAlpha": true,
+    "fullyTransparentPixels": 2912622,
+    "boundsAlphaAbove16": {
+      "left": 407,
+      "top": 252,
+      "right": 1641,
+      "bottom": 1773
+    },
+    "output": "public/devil-fruits/hie-hie.webp",
+    "outputBytes": 54390
+  },
+  {
+    "file": "public/devil-fruits/mera-mera.png",
+    "width": 2048,
+    "height": 2048,
+    "sourceBytes": 2743821,
+    "hasAlpha": true,
+    "fullyTransparentPixels": 2889478,
+    "boundsAlphaAbove16": {
+      "left": 407,
+      "top": 252,
+      "right": 1640,
+      "bottom": 1773
+    },
+    "output": "public/devil-fruits/mera-mera.webp",
+    "outputBytes": 48920
+  },
+  {
+    "file": "public/devil-fruits/ope-ope.png",
+    "width": 2048,
+    "height": 2048,
+    "sourceBytes": 2641336,
+    "hasAlpha": true,
+    "fullyTransparentPixels": 2911251,
+    "boundsAlphaAbove16": {
+      "left": 407,
+      "top": 253,
+      "right": 1640,
+      "bottom": 1773
+    },
+    "output": "public/devil-fruits/ope-ope.webp",
+    "outputBytes": 41710
+  },
+  {
+    "file": "public/devil-fruits/pika-pika.png",
+    "width": 2048,
+    "height": 2048,
+    "sourceBytes": 2636216,
+    "hasAlpha": true,
+    "fullyTransparentPixels": 2913487,
+    "boundsAlphaAbove16": {
+      "left": 407,
+      "top": 251,
+      "right": 1640,
+      "bottom": 1773
+    },
+    "output": "public/devil-fruits/pika-pika.webp",
+    "outputBytes": 51222
+  },
+  {
+    "file": "public/devil-fruits/yami-yami.png",
+    "width": 2048,
+    "height": 2048,
+    "sourceBytes": 2314674,
+    "hasAlpha": true,
+    "fullyTransparentPixels": 2908691,
+    "boundsAlphaAbove16": {
+      "left": 406,
+      "top": 251,
+      "right": 1641,
+      "bottom": 1774
+    },
+    "output": "public/devil-fruits/yami-yami.webp",
+    "outputBytes": 29970
+  },
+  {
+    "file": "public/haki/armament-haki.png",
+    "width": 2048,
+    "height": 2048,
+    "sourceBytes": 2362901,
+    "hasAlpha": true,
+    "fullyTransparentPixels": 3386399,
+    "boundsAlphaAbove16": {
+      "left": 282,
+      "top": 249,
+      "right": 1753,
+      "bottom": 1727
+    },
+    "output": "public/haki/armament-haki.webp",
+    "outputBytes": 95804
+  },
+  {
+    "file": "public/haki/conquerors-haki.png",
+    "width": 2048,
+    "height": 2048,
+    "sourceBytes": 2381931,
+    "hasAlpha": true,
+    "fullyTransparentPixels": 3442312,
+    "boundsAlphaAbove16": {
+      "left": 211,
+      "top": 243,
+      "right": 1867,
+      "bottom": 1782
+    },
+    "output": "public/haki/conquerors-haki.webp",
+    "outputBytes": 130088
+  },
+  {
+    "file": "public/haki/observation-haki.png",
+    "width": 2048,
+    "height": 2048,
+    "sourceBytes": 2494119,
+    "hasAlpha": true,
+    "fullyTransparentPixels": 3222253,
+    "boundsAlphaAbove16": {
+      "left": 299,
+      "top": 328,
+      "right": 1713,
+      "bottom": 1718
+    },
+    "output": "public/haki/observation-haki.webp",
+    "outputBytes": 96232
+  }
+]

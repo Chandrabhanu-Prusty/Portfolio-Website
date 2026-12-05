@@ -131,3 +131,28 @@ The original remains byte-for-byte intact. The scene loads `going-merry-preview.
 In the transformed GLB scene, the real vertex bounds are X −4.760 to 1.878, Y −1.232 to 3.918 and Z −2.833 to 1.030. The asset is Y-up with its ram figurehead toward +X and its original origin at (0, 0, 0). Runtime mapping centers X/Z by (1.441, 0.902), turns +X to +Z and scales uniformly to 17 units long, approximately 9.9 wide and 13.2 tall. It places sea level at source Y −0.61 so the keel remains submerged in the wave troughs. The four mesh nodes are material groups. Mast, flags, sails, rigging and wooden elements share mesh groups. Later cloth animation would require extracting isolated surfaces from an authorized derivative.
 
 The static fallback uses `world-preview.webp` (1280 × 581, 35,720 bytes) and `world-preview-compact.webp` (390 × 392, 10,250 bytes), captured from the procedural scene at landscape and phone framing. Both render without WebGL and are loaded below the fold.
+
+## Phase 08B–08E · Supplied vault, fruits and Haki
+
+Provenance: all eleven original PNGs supplied by the owner for this phase; used locally without regeneration, replacement or remote hotlinks. Artist, generation history, copyright authorization and redistribution license were not supplied and remain unverified. Owner supply is not an independent licensing verification. Existing parchment texture is reused under its prior provenance record.
+
+The actual vault source is `public/haki/treasure-vault.png` (not the proposed environments path). It is 2752 × 1536, 8,502,192 bytes, RGBA but completely opaque. Its 2400 × 1340 WebP is 416,132 bytes. Counters flank the open center floor; the painted ship is part of the provided environment, not a replacement sailing vessel.
+
+Each fruit source is 2048 × 2048 with genuine zero-alpha pixels. Significant alpha bounds are almost identical: approximately X 406–1641 and Y 251–1774. Roughly 20% horizontal and 12% top transparent padding is deliberately preserved for identical registration. All seven share the same round body, curling stem, frontal lighting and illustrated edge style. Gomu and Ope are similar purple/pink silhouettes; labels and ROOM geometry distinguish them. Yami is intentionally much darker. No rectangular checkerboard background was found in the fruit cutouts. Edge detail is antialiased, with a small peripheral sparkle in some sources retained as supplied. Contact shadows and localized light integrate them with the warmer painting.
+
+All three Haki sources are 2048 × 2048 with real transparency. Armament bounds: (282,249)–(1753,1727); Conqueror’s: (211,243)–(1867,1782); Observation: (299,328)–(1713,1718). Observation contains a visibly tiled/checkered texture within the ring; this is image content, not evidence of an opaque rectangular background. It remains unchanged and is a visual limitation for owner review. The ring assets are proportionally consistent; the red lightning silhouette extends farther than the others.
+
+| Derivative (alongside preserved PNG) | WebP bytes |
+|---|---:|
+| gomu-gomu.webp | 42,772 |
+| mera-mera.webp | 48,920 |
+| ope-ope.webp | 41,710 |
+| yami-yami.webp | 29,970 |
+| goro-goro.webp | 56,914 |
+| pika-pika.webp | 51,222 |
+| hie-hie.webp | 54,390 |
+| observation-haki.webp | 96,232 |
+| armament-haki.webp | 95,804 |
+| conquerors-haki.webp | 130,088 |
+
+Fruit and Haki WebPs are 640 × 640, quality 88 with alpha quality 100. Vault uses quality 84. Existing installed Sharp supplied the conversions; no package was installed. Full per-file dimensions, sizes and measured alpha bounds are in `artifacts/phase08/asset-audit.json`. Source and derivative totals and verification artifacts are reported in the Phase 08 review report. These assets support touch and static HTML without WebGL.

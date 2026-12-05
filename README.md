@@ -38,3 +38,11 @@ Visit / in a fresh tab session, use Skip Intro or Escape, then Replay Intro in t
 Open `/#journey` and choose **Start voyage** to follow Going Merry through six landfalls. The local Log Pose opens any checkpoint directly. Use **Pause voyage** to read at your pace or the Camera menu to inspect the atlas. The regional chart, checkpoint records and original chronology are available as HTML below the scene.
 
 Going Merry stays throughout the 3D journey. The painted Thousand Sunny homepage is a separate chapter. See ASSETS.md for the ship credit and source terms.
+
+## Phase 08B–08E preview
+
+Open `/#skills` to explore the supplied treasure vault. Select any of seven fruits to open its encyclopedia entry, inspect technology evidence, switch fruits, and close with Escape or Return to the collection. Mastery of Haki follows with three separate interactions. The technical index is available without JavaScript; Recruiter Mode uses the same skill evidence.
+
+Pause effects stops the chapter's motion. Reduced motion uses immediate states. The collection reflows on mobile and does not require hover or WebGL. Phase 06 is owner-approved; detailed island decoration, Phase 07 and Phase 09 remain deferred. No commit, push or deployment is part of Phase 08.
+
+For an installed Chrome, PowerShell: `$env:PLAYWRIGHT_CHANNEL='chrome'`, then `npm run test:browser`. The local recording helper can be installed with `PLAYWRIGHT_BROWSERS_PATH` pointed at `.browser-cache`; the cache is ignored. See `artifacts/phase08/REPORT.md` for actual validation, asset limitations, screenshots, recording and local measurements.

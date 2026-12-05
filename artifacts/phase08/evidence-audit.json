@@ -1,0 +1,91 @@
+{
+  "inspectedOn": "2026-12-04",
+  "mechanism": "Connected GitHub public contents API, default branch. Store metadata only; no external file bodies or credentials.",
+  "limitation": "Repository implementation evidence does not establish individual contribution or proficiency.",
+  "files": [
+    {
+      "repository": "JARVIS-Final",
+      "path": "README.md",
+      "blobSha": "5706e2b5953a4df9b9aa55c424d2a5c70130474e",
+      "url": "https://github.com/Chandrabhanu-Prusty/JARVIS-Final/blob/main/README.md"
+    },
+    {
+      "repository": "Invictus-Hackathon",
+      "path": "README.md",
+      "blobSha": "8978fe4b4e866345eaa95204c695982691134dd4",
+      "url": "https://github.com/Chandrabhanu-Prusty/Invictus-Hackathon/blob/main/README.md"
+    },
+    {
+      "repository": "TrustDocs",
+      "path": "README.md",
+      "blobSha": "34c195ca0ff7986479d261b7f14d152c3d85e969",
+      "url": "https://github.com/Chandrabhanu-Prusty/TrustDocs/blob/main/README.md"
+    },
+    {
+      "repository": "Seva-Sahyog-Education-Platform",
+      "path": "README.md",
+      "blobSha": "3374f0ed5db64c2ab0d74e8d63e34ecc9bc4afdb",
+      "url": "https://github.com/Chandrabhanu-Prusty/Seva-Sahyog-Education-Platform/blob/main/README.md"
+    },
+    {
+      "repository": "DevOps-Python-CI-Pipeline",
+      "path": "README.md",
+      "blobSha": "032aca3b6e8d3b14a19ef2f4e2a58ea99b34f1e6",
+      "url": "https://github.com/Chandrabhanu-Prusty/devops-python-ci-pipeline/blob/main/README.md"
+    },
+    {
+      "repository": "Bachat-Karo",
+      "path": "README.md",
+      "blobSha": "20f8e91f2096d441fa3100e36d6412defacf8491",
+      "url": "https://github.com/Chandrabhanu-Prusty/Bachat-Karo/blob/main/README.md"
+    },
+    {
+      "repository": "DE-mini-project",
+      "path": "README.md",
+      "blobSha": "9201dc8f968d8e3bbe842de4f5e66acb5442ba3b",
+      "url": "https://github.com/Chandrabhanu-Prusty/DE-mini-project/blob/main/README.md"
+    },
+    {
+      "repository": "JARVIS-Final",
+      "path": "app/frontend/package.json",
+      "blobSha": "fa73d19b3e08bad5e0bfa82c7a3cde5184af7025",
+      "url": "https://github.com/Chandrabhanu-Prusty/JARVIS-Final/blob/main/app/frontend/package.json"
+    },
+    {
+      "repository": "TrustDocs",
+      "path": "backend/package.json",
+      "blobSha": "9249651dd526cb1667b0f01a9acae1faa4d036de",
+      "url": "https://github.com/Chandrabhanu-Prusty/TrustDocs/blob/main/backend/package.json"
+    },
+    {
+      "repository": "Seva-Sahyog-Education-Platform",
+      "path": "flutter_app/pubspec.yaml",
+      "blobSha": "231c032fad365fb0bad473a6b3dfb70664b66207",
+      "url": "https://github.com/Chandrabhanu-Prusty/Seva-Sahyog-Education-Platform/blob/main/flutter_app/pubspec.yaml"
+    },
+    {
+      "repository": "Bachat-Karo",
+      "path": "pubspec.yaml",
+      "blobSha": "26acd313b82b904eca816644ae3e9d99e112dea8",
+      "url": "https://github.com/Chandrabhanu-Prusty/Bachat-Karo/blob/main/pubspec.yaml"
+    },
+    {
+      "repository": "DE-mini-project",
+      "path": "SportsPulse/sql/schema.sql",
+      "blobSha": "7c8bd51bab5ca55c783baed778b31880e2a67231",
+      "url": "https://github.com/Chandrabhanu-Prusty/DE-mini-project/blob/main/SportsPulse/sql/schema.sql"
+    },
+    {
+      "repository": "Invictus-Hackathon",
+      "path": "pcb-inventory-backend/package.json",
+      "blobSha": "e768402496916569abfb7617697b138aeee87e75",
+      "url": "https://github.com/Chandrabhanu-Prusty/Invictus-Hackathon/blob/main/pcb-inventory-backend/package.json"
+    },
+    {
+      "repository": "devops-python-ci-pipeline",
+      "path": ".github/workflows/python-ci.yml",
+      "blobSha": "dfa8fca60449651459bbb5bd12e4afdc6ee146b0",
+      "url": "https://github.com/Chandrabhanu-Prusty/devops-python-ci-pipeline/blob/main/.github/workflows/python-ci.yml"
+    }
+  ]
+}

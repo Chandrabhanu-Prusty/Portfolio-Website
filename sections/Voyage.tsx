@@ -1,3 +1,4 @@
+import { DevilFruitArsenal } from "@/components/DevilFruitArsenal";
 import { GrandLine } from "./GrandLine";
 import { AboutCaptain } from "./AboutCaptain";
 import { Transmission } from "@/components/Transmission";
@@ -8,7 +9,7 @@ import { Navigation } from "@/components/Navigation";
 import { RomanceDawn, deckPreload } from "@/components/RomanceDawn";
 import { Archive } from "@/components/Archive";
 import { Featured } from "@/components/Featured";
-import { Arsenal,Bounties } from "@/components/Records";
+import { Bounties } from "@/components/Records";
 import { chapters } from "@/data/chapters";
 import { profile } from "@/data/profile";
 import { archive,catalog } from "@/data/catalog";
@@ -21,7 +22,7 @@ export function Voyage(){preload(deckPreload,{as:"image",fetchPriority:"high"});
  <RomanceDawn/>
  <AboutCaptain/>
  <GrandLine/>
- <Chapter n={4}><Arsenal/><div className="haki">{["Observation · Problem-solving and analysis","Armament · Engineering fundamentals","Conqueror’s · Leadership and collaboration"].map(h=><p key={h}>{h}</p>)}</div></Chapter>
+ <DevilFruitArsenal/>
  <Chapter n={5}><Featured items={catalog}/></Chapter><Chapter n={6}><Bounties/></Chapter>
  <Chapter n={7}><Archive items={archive.map(({name,html_url,language})=>({name,html_url,language}))}/></Chapter>
  <Chapter n={8}><div className="station" data-scene="communication"><Radio aria-hidden="true"/><p>Reach me in {profile.city}, or send a message through my professional profiles.</p></div><a href={profile.linkedin}>LinkedIn</a> · <a href={profile.github}>GitHub</a></Chapter>

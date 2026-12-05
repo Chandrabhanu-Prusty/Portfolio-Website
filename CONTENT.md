@@ -36,3 +36,21 @@ The Captain, The Craft, The Alliances and Beyond the Horizon use first-person ed
 The owner-defined order is Birth, Schooling, Higher Secondary, College, ISA, and GDG. Birth and college use day precision. Schooling and higher secondary have no dates in the checkpoint registry. ISA uses June 2026. GDG uses the August 2026 Organizer milestone and includes the earlier August 2025 operations role.
 
 Education and role names come from the public content records. The owner-supplied résumé corroborates the CBSE marks and supplies the four-semester CGPA, ISA React and Flutter/Supabase work, workshop facilitation, and GDG leadership summary. The Phase 06 role title for ISA follows the existing portfolio and the owner's brief. The panel links to the public Project BEN repository and uses the résumé for the project summary. No internship, private contact details, unverified ranking, or new milestone dates are added.
+
+## Phase 08B–08E · Repository evidence audit, 4 December 2026
+
+All seven candidates were inspected through the connected GitHub public contents API (default branch), including README context. Public technologies now describe repository implementations, not personal proficiency or sole authorship. Unrelated project publication and milestone flags remain unchanged.
+
+| Category | Repository evidence | Published technologies |
+|---|---|---|
+| Frontend | JARVIS-Final/app/frontend/package.json and README | React, TypeScript, Vite |
+| Backend | Invictus-Hackathon/pcb-inventory-backend/package.json and README | Node.js, Express, PostgreSQL |
+| AI and ML | TrustDocs/backend/package.json and README | RAG, LlamaIndex, Ollama, FAISS |
+| Databases | Seva-Sahyog-Education-Platform/README.md and flutter_app/pubspec.yaml | Supabase, PostgreSQL |
+| Cloud and Developer Tools | devops-python-ci-pipeline/.github/workflows/python-ci.yml | GitHub Actions, Python, pytest |
+| Mobile | Bachat-Karo/pubspec.yaml and README | Dart, Flutter, Provider |
+| Data Engineering | DE-mini-project/README.md and SportsPulse/sql/schema.sql | PostgreSQL, Python, Apache Airflow, Parquet |
+
+Source links live in typed skill records, with context links in every dossier. An initial guessed backend/package.json for Electrolyte returned 404; its README identified the actual pcb-inventory-backend path, which was then inspected successfully. No unsupported candidate was substituted. TrustDocs README credits a team; the portfolio does not imply sole authorship. No percentages, invented experience durations, certifications or personal performance claims were added.
+
+Haki meanings are creative professional metaphors. Observation references SportsPulse's documented validation architecture. Armament references an inspected CI implementation. Conqueror’s uses the existing GDG Organizer record and owner-supplied résumé, explicitly labeled owner-provided, not independently verified public role evidence. The résumé was already parsed and corroborated for Phase 06; no additional private résumé contact details are published. Fruit/software mappings are owner-defined thematic associations, not One Piece canon.
